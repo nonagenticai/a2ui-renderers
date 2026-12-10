@@ -23,7 +23,7 @@ A host that cannot resolve or run its upstream package in CI is recorded as
 | `web/angular` | `@a2ui/angular` | 0.17.0 | `ng test` (vitest runner) | **PASS** (2 tests) |
 | `flutter/` | `a2ui_flutter` | 0.6.0 | `flutter test` | **BLOCKED locally** — `flutter: not installed on this host`; CI host is the next step |
 | `swift/` | `A2UISwiftCore` + `BasicCatalog` | v0.13.0+swift | `swift build` | **BUILD PASS** — `swift test` needs XCTest (Command Line Tools has none); a macos-14 CI job was cancelled by the platform before running any step, so the test is unclaimed |
-| `compose/` | `androidx.compose.material3:material3-a2ui` | 1.0.0-alpha03 | instrumented test | **BLOCKED** — needs Android SDK + emulator, absent here; the POM resolves (HTTP 200) but `androidx.a2ui.compose:compose:1.0.0-alpha03` does **not** (HTTP 404) |
+| `compose/` | `androidx.compose.material3:material3-a2ui` | 1.0.0-alpha03 | `./gradlew test` (Robolectric, JVM) | **PASS** (2 tests) — fixture components render, Button action reaches `outboundEvents`; alpha03 itself accepts only v0.9 envelopes, so the fixture's v1.0 envelope is rejected (proven by the second test) and the test down-converts the envelope. See [`compose/README.md`](compose/README.md) |
 
 Protocol version: A2UI **1.0**. The renderer packages are 0.17.x while the
 protocol is 1.0; the fixtures carry `"version": "1.0"` and the Basic Catalog id.
@@ -57,10 +57,14 @@ still renders a valid tree.
   workflow was added and cancelled by the platform before any step ran (two
   attempts, `conclusion: cancelled`, `steps: []`), so this repository does not
   claim the Swift test — only `swift build`.
-- **Compose**: `material3-a2ui:1.0.0-alpha03` is the real coordinate (200);
-  `androidx.a2ui.compose:compose:1.0.0-alpha03` is not (404). A host needs an
-  Android SDK and emulator, which this fleet does not have; the test would be an
-  instrumented `onNodeWithText` check.
+- **Compose**: `androidx.compose.material3:material3-a2ui:1.0.0-alpha03` is the
+  real coordinate (`androidx.a2ui.compose:compose` is 404). It renders on a JVM
+  under Robolectric (no emulator); AGP 9.3.1 and compileSdk 37.1 are required
+  by the AAR metadata. The upstream parser and catalog are v0.9-only despite the
+  artifact name, so the committed v1.0 envelope is rejected with
+  `Unsupported protocol version: 1.0. expected: [v0.9, v0.9.1]`; the host
+  down-converts only the envelope and renders the committed components.
+  Details and exact commands: [`compose/README.md`](compose/README.md).
 
 ## Run
 
