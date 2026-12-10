@@ -48,18 +48,13 @@ still renders a valid tree.
 - **Flutter**: `flutter test` renders `fixtures/home-hero.json` through
   `a2ui_flutter` 0.6.0 (Flutter 3.50.2): the known text is found and the
   fixture Button dispatches `open` with its URL.
-- **SwiftUI adapter**: the tag `v0.13.0+swift` has a root `Package.swift` and the
-  core products build here. The `A2UISwiftUI` product does **not** build with
-  Command Line Tools alone (`external macro implementation type
-  'SwiftUIMacros.EntryMacro' could not be found`), so the host pins the core
-  products and the SwiftUI view layer is unclaimed until it builds under Xcode.
-  Similarly, `swift test` needs XCTest, which CLT does not ship. A `macos-14`
-  workflow was added and cancelled by the platform before any step ran (two
-  attempts, `conclusion: cancelled`, `steps: []`), so this repository does not
-  claim the Swift test — only `swift build`.
-- **SwiftUI adapter**: the 2026-12-10 investigation (exact commands, errors, root cause, unblock paths) is in [
-  `swift/README.md`](swift/README.md); its status is **BLOCKED** — CLT ships no
-  `libSwiftUIMacros`.
+- **SwiftUI adapter**: the core products build (`swift build`); the `A2UISwiftUI`
+  product does **not** with Command Line Tools alone — `external macro
+  implementation type 'SwiftUIMacros.EntryMacro' could not be found`, because CLT
+  ships no `libSwiftUIMacros`. `swift test` also needs XCTest, absent under CLT.
+  The 2026-12-10 investigation (commands, errors, root cause, unblock paths) is in
+  [`swift/README.md`](swift/README.md); status **BLOCKED** until Xcode or a
+  603.x-built plugin exists.
 - **Compose**: `androidx.compose.material3:material3-a2ui:1.0.0-alpha03` is the
   real coordinate (`androidx.a2ui.compose:compose` is 404). It renders on a JVM
   under Robolectric (no emulator); AGP 9.3.1 and compileSdk 37.1 are required
