@@ -1,0 +1,18 @@
+name: a2ui_flutter_host
+description: Flutter host that renders the committed A2UI 1.0 fixture through the upstream a2ui_flutter package.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  a2ui_core: 0.10.0
+  a2ui_flutter: 0.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
