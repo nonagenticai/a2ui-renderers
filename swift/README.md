@@ -6,7 +6,8 @@ Two levels, two different statuses:
 |---|---|
 | `A2UISwiftCore` + `BasicCatalog` (this package's `Host` target) | **BUILD PASS** — `swift build` completes |
 | `A2UISwiftUI` (the upstream SwiftUI adapter) | **BUILD PASS with `SwiftUIMacrosCompat/`** (see 2026-12-10 update); without the shim it is still blocked |
-| `swift test` (the existing XCTest target) | **STATUS BLOCKED** — XCTest is not in CLT |
+| `SwiftUIHost/` — the upstream `Surface` view over our fixture | **RENDER PASS** — `SwiftUIRenderCheck` renders `home-hero` through `A2UISwiftUI` to a 600×800 PNG (`SwiftUIHost/README.md`) |
+| `swift test` (the existing XCTest target) | **STATUS BLOCKED** — CLT ships neither XCTest nor Swift Testing as linkable modules |
 
 Toolchain: Apple Swift 6.3.3 (swiftlang-6.3.3.1.3), `xcode-select -p` =
 `/Library/Developer/CommandLineTools`; no Xcode installed.
