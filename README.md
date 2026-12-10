@@ -1,0 +1,70 @@
+# a2ui-renderers
+
+Proof that nonagentic.ai's committed A2UI 1.0 surfaces render through the
+protocol's **upstream** renderer SDKs — not only through our own web client.
+
+Each host does the same three things, and that is the acceptance test:
+
+1. load a committed fixture from [`fixtures/`](fixtures/) — real surfaces the
+   live site serves, with their SHA-256 recorded in [`fixtures/SOURCES.md`](fixtures/SOURCES.md);
+2. hand the `createSurface` message to the upstream SDK's processor;
+3. assert a known string renders, the Button's action is delivered, and the
+   surface's accessibility text is present.
+
+A host that cannot resolve or run its upstream package in CI is recorded as
+**blocked with the command that proved it** in this README — never claimed.
+
+## Hosts and pinned upstream versions
+
+| Host | SDK | Version | Test | Status |
+|---|---|---|---|---|---|
+| `web/react` | `@a2ui/react` | 0.17.0 | vitest + jsdom | **PASS** (3 tests) |
+| `web/lit` | `@a2ui/lit` | 0.17.0 | vitest + jsdom | **PASS** (2 tests) |
+| `web/angular` | `@a2ui/angular` | 0.17.0 | `ng test` (vitest runner) | **PASS** (2 tests) |
+| `flutter/` | `a2ui_flutter` | 0.6.0 | `flutter test` | **BLOCKED locally** — `flutter: not installed on this host`; CI host is the next step |
+| `swift/` | `A2UISwiftUI` | v0.13.0+swift | `swift test` | see note |
+| `compose/` | `androidx.compose.material3:material3-a2ui` | 1.0.0-alpha03 | instrumented test | **BLOCKED** — needs Android SDK + emulator, absent here; the POM resolves (HTTP 200) but `androidx.a2ui.compose:compose:1.0.0-alpha03` does **not** (HTTP 404) |
+
+Protocol version: A2UI **1.0**. The renderer packages are 0.17.x while the
+protocol is 1.0; the fixtures carry `"version": "1.0"` and the Basic Catalog id.
+
+## Fixtures
+
+`book-editions.json`, `home-hero.json` and `applications.json` are copied
+byte-for-byte from the live site's committed artefacts
+(`nonagenticai/nonagentic_homepage`, `assets/a2ui/en/`). They exercise Text,
+Column, Row, Card, Image, Button, List, and the site's presentation extension
+(`component["@metadata"].extensions.html`) — a host that ignores the extension
+still renders a valid tree.
+
+## What this repo does NOT do
+
+- It does not publish or republish any upstream SDK.
+- It does not define a new catalog. The fixtures use the A2UI 1.0 Basic Catalog.
+- It makes no claim about an SDK whose test does not run here.
+
+## Notes per platform
+
+- **Flutter**: the package is published (pub.dev 0.6.0) and ships a v1.0
+  `basicCatalog()`; the host can only be proven where Flutter exists. Recorded
+  blocked here with the exactly-run command, not claimed.
+- **SwiftUI**: the upstream tag `v0.13.0+swift` has a root `Package.swift`, so it
+  is SPM-consumable; a host is a small `swift test` package once time is spent on
+  it. Not claimed until its test runs.
+- **Compose**: `material3-a2ui:1.0.0-alpha03` is the real coordinate (200);
+  `androidx.a2ui.compose:compose:1.0.0-alpha03` is not (404). A host needs an
+  Android SDK and emulator, which this fleet does not have; the test would be an
+  instrumented `onNodeWithText` check.
+
+## Run
+
+```bash
+# web hosts
+cd web/react && bun install && bun run test   # same shape in web/lit, web/angular
+# flutter
+cd flutter && flutter test
+# swift
+cd swift && swift test
+# compose
+cd compose && ./gradlew test
+```

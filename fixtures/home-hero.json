@@ -1,0 +1,212 @@
+{
+  "createSurface": {
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h1"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ttl_children_0",
+          "ttl_children_1",
+          "ttl_children_2"
+        ],
+        "component": "Column",
+        "id": "ttl",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ttl_children_0",
+        "text": "AI that finishes the work — ",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "em"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ttl_children_1",
+        "text": "and proves it",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ttl_children_2",
+        "text": ".",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "act_a1__text_1",
+        "text": "Explore the design",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-teal btn-lg hero-cta"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "https://conveyor.nonagentic.ai/design/"
+            },
+            "name": "open"
+          }
+        },
+        "child": "act_a1__text_1",
+        "component": "Button",
+        "id": "act_a1",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "act_a2__text_1",
+        "text": "Play the Conveyor game demo",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-lg hero-cta"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/game"
+            },
+            "name": "open"
+          }
+        },
+        "child": "act_a2__text_1",
+        "component": "Button",
+        "id": "act_a2",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "root__text_1",
+        "text": "A production system for AI work",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "sub",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "root__text_2",
+        "text": "A person sets the goal and the limits. The system decides how the work is split, what each step may touch, and what counts as done. An agent executes a step — and every job leaves a record you can check.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "home-actions"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "act_a1",
+          "act_a2"
+        ],
+        "component": "Column",
+        "id": "root__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "root__text_3",
+        "text": "Apache-2.0 · Public design · Built in the open",
+        "variant": "body"
+      },
+      {
+        "align": "stretch",
+        "children": [
+          "root__text_1",
+          "ttl",
+          "root__text_2",
+          "root__column_1",
+          "root__text_3"
+        ],
+        "component": "Column",
+        "id": "root",
+        "justify": "start"
+      }
+    ],
+    "metadata": {
+      "extensions": {
+        "direction": "ltr",
+        "locale": "en"
+      }
+    },
+    "surfaceId": "home-hero-en"
+  },
+  "version": "1.0"
+}

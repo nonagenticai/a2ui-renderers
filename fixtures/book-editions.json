@@ -1,0 +1,622 @@
+{
+  "createSurface": {
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "webp": "/assets/book/cover_EN.webp"
+            }
+          }
+        },
+        "component": "Image",
+        "description": {
+          "@path": "/editions/en/alt"
+        },
+        "fit": "contain",
+        "id": "ed_en__image_1",
+        "url": "/assets/book/cover_EN.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "lang-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_en__text_1",
+        "text": {
+          "@path": "/editions/en/native"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cta-hint",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_en__text_2",
+        "text": {
+          "@path": "/book/cta"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cover-card",
+              "href": "/book/request?lang=en"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ed_en__image_1",
+          "ed_en__text_1",
+          "ed_en__text_2"
+        ],
+        "component": "Column",
+        "id": "ed_en",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "webp": "/assets/book/cover_NL.webp"
+            }
+          }
+        },
+        "component": "Image",
+        "description": {
+          "@path": "/editions/nl/alt"
+        },
+        "fit": "contain",
+        "id": "ed_nl__image_1",
+        "url": "/assets/book/cover_NL.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "lang-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_nl__text_1",
+        "text": {
+          "@path": "/editions/nl/native"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cta-hint",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_nl__text_2",
+        "text": {
+          "@path": "/book/cta"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cover-card",
+              "href": "/book/request?lang=nl"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ed_nl__image_1",
+          "ed_nl__text_1",
+          "ed_nl__text_2"
+        ],
+        "component": "Column",
+        "id": "ed_nl",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "webp": "/assets/book/cover_PL.webp"
+            }
+          }
+        },
+        "component": "Image",
+        "description": {
+          "@path": "/editions/pl/alt"
+        },
+        "fit": "contain",
+        "id": "ed_pl__image_1",
+        "url": "/assets/book/cover_PL.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "lang-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_pl__text_1",
+        "text": {
+          "@path": "/editions/pl/native"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cta-hint",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_pl__text_2",
+        "text": {
+          "@path": "/book/cta"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cover-card",
+              "href": "/book/request?lang=pl"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ed_pl__image_1",
+          "ed_pl__text_1",
+          "ed_pl__text_2"
+        ],
+        "component": "Column",
+        "id": "ed_pl",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "webp": "/assets/book/cover_FR.webp"
+            }
+          }
+        },
+        "component": "Image",
+        "description": {
+          "@path": "/editions/fr/alt"
+        },
+        "fit": "contain",
+        "id": "ed_fr__image_1",
+        "url": "/assets/book/cover_FR.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "lang-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_fr__text_1",
+        "text": {
+          "@path": "/editions/fr/native"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cta-hint",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_fr__text_2",
+        "text": {
+          "@path": "/book/cta"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cover-card",
+              "href": "/book/request?lang=fr"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ed_fr__image_1",
+          "ed_fr__text_1",
+          "ed_fr__text_2"
+        ],
+        "component": "Column",
+        "id": "ed_fr",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "webp": "/assets/book/cover_ES.webp"
+            }
+          }
+        },
+        "component": "Image",
+        "description": {
+          "@path": "/editions/es/alt"
+        },
+        "fit": "contain",
+        "id": "ed_es__image_1",
+        "url": "/assets/book/cover_ES.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "lang-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_es__text_1",
+        "text": {
+          "@path": "/editions/es/native"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cta-hint",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_es__text_2",
+        "text": {
+          "@path": "/book/cta"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cover-card",
+              "href": "/book/request?lang=es"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ed_es__image_1",
+          "ed_es__text_1",
+          "ed_es__text_2"
+        ],
+        "component": "Column",
+        "id": "ed_es",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "webp": "/assets/book/cover_DE.webp"
+            }
+          }
+        },
+        "component": "Image",
+        "description": {
+          "@path": "/editions/de/alt"
+        },
+        "fit": "contain",
+        "id": "ed_de__image_1",
+        "url": "/assets/book/cover_DE.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "lang-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_de__text_1",
+        "text": {
+          "@path": "/editions/de/native"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cta-hint",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_de__text_2",
+        "text": {
+          "@path": "/book/cta"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cover-card",
+              "href": "/book/request?lang=de"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ed_de__image_1",
+          "ed_de__text_1",
+          "ed_de__text_2"
+        ],
+        "component": "Column",
+        "id": "ed_de",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "webp": "/assets/book/cover_AR.webp"
+            }
+          }
+        },
+        "component": "Image",
+        "description": {
+          "@path": "/editions/ar/alt"
+        },
+        "fit": "contain",
+        "id": "ed_ar__image_1",
+        "url": "/assets/book/cover_AR.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "lang-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_ar__text_1",
+        "text": {
+          "@path": "/editions/ar/native"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cta-hint",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_ar__text_2",
+        "text": {
+          "@path": "/book/cta"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cover-card",
+              "href": "/book/request?lang=ar"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ed_ar__image_1",
+          "ed_ar__text_1",
+          "ed_ar__text_2"
+        ],
+        "component": "Column",
+        "id": "ed_ar",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "webp": "/assets/book/cover_HE.webp"
+            }
+          }
+        },
+        "component": "Image",
+        "description": {
+          "@path": "/editions/he/alt"
+        },
+        "fit": "contain",
+        "id": "ed_he__image_1",
+        "url": "/assets/book/cover_HE.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "lang-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_he__text_1",
+        "text": {
+          "@path": "/editions/he/native"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cta-hint",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ed_he__text_2",
+        "text": {
+          "@path": "/book/cta"
+        },
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "cover-card",
+              "href": "/book/request?lang=he"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ed_he__image_1",
+          "ed_he__text_1",
+          "ed_he__text_2"
+        ],
+        "component": "Column",
+        "id": "ed_he",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "book-covers",
+              "id": "book-covers"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ed_en",
+          "ed_nl",
+          "ed_pl",
+          "ed_fr",
+          "ed_es",
+          "ed_de",
+          "ed_ar",
+          "ed_he"
+        ],
+        "component": "Column",
+        "id": "root",
+        "justify": "start"
+      }
+    ],
+    "dataModel": {
+      "book": {
+        "cta": "Request the book"
+      },
+      "editions": {
+        "ar": {
+          "alt": "Common Practice book cover — A Business Novel About Becoming an AI-Native Organization, From the Bottom Up, by George Dekker.",
+          "native": "العربية"
+        },
+        "de": {
+          "alt": "Common Practice book cover — A Business Novel About Becoming an AI-Native Organization, From the Bottom Up, by George Dekker.",
+          "native": "Deutsch"
+        },
+        "en": {
+          "alt": "Common Practice book cover — A Business Novel About Becoming an AI-Native Organization, From the Bottom Up, by George Dekker.",
+          "native": "English"
+        },
+        "es": {
+          "alt": "Common Practice book cover — A Business Novel About Becoming an AI-Native Organization, From the Bottom Up, by George Dekker.",
+          "native": "Español"
+        },
+        "fr": {
+          "alt": "Common Practice book cover — A Business Novel About Becoming an AI-Native Organization, From the Bottom Up, by George Dekker.",
+          "native": "Français"
+        },
+        "he": {
+          "alt": "Common Practice book cover — A Business Novel About Becoming an AI-Native Organization, From the Bottom Up, by George Dekker.",
+          "native": "עברית"
+        },
+        "nl": {
+          "alt": "Common Practice book cover — A Business Novel About Becoming an AI-Native Organization, From the Bottom Up, by George Dekker.",
+          "native": "Nederlands"
+        },
+        "pl": {
+          "alt": "Common Practice book cover — A Business Novel About Becoming an AI-Native Organization, From the Bottom Up, by George Dekker.",
+          "native": "Polski"
+        }
+      }
+    },
+    "metadata": {
+      "extensions": {
+        "direction": "ltr",
+        "locale": "en"
+      }
+    },
+    "surfaceId": "book-editions-en"
+  },
+  "version": "1.0"
+}

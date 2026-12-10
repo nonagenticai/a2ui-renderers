@@ -1,0 +1,1930 @@
+{
+  "createSurface": {
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_conveyor__text_1",
+        "text": "Conveyor",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_conveyor__text_2",
+        "text": "The organisational operating model for AI work: jobs, procedures, authority, evidence and versioned improvement.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "count",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_conveyor__text_3",
+        "text": "1 public repo",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-live"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_conveyor_links_0",
+          "ac_conveyor_links_1"
+        ],
+        "component": "Column",
+        "id": "ac_conveyor__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-label",
+              "tag": "div"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_conveyor__text_4",
+        "text": "Public repositories",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_conveyor_chips_0"
+        ],
+        "component": "Column",
+        "id": "ac_conveyor__column_3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos-wrap"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_conveyor__text_4",
+          "ac_conveyor__column_3"
+        ],
+        "component": "Column",
+        "id": "ac_conveyor__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-row",
+              "id": "conveyor"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_conveyor__text_1",
+          "ac_conveyor__text_2",
+          "ac_conveyor__text_3",
+          "ac_conveyor__column_1",
+          "ac_conveyor__column_2"
+        ],
+        "component": "Column",
+        "id": "ac_conveyor",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_conveyor_links_0__text_1",
+        "text": "Design site ↗",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "https://conveyor.nonagentic.ai/design/"
+            },
+            "name": "open"
+          }
+        },
+        "child": "ac_conveyor_links_0__text_1",
+        "component": "Button",
+        "id": "ac_conveyor_links_0",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_conveyor_links_1__text_1",
+        "text": "Repository ↗",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "https://github.com/nonagenticai/conveyor"
+            },
+            "name": "open"
+          }
+        },
+        "child": "ac_conveyor_links_1__text_1",
+        "component": "Button",
+        "id": "ac_conveyor_links_1",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/conveyor",
+              "tag": "span",
+              "title": "The organisational operating model for AI work — Rust, Postgres and a Leptos UI."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_conveyor_chips_0",
+        "text": "conveyor",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_agent__text_1",
+        "text": "Agent",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_agent__text_2",
+        "text": "Customer care that answers from your knowledge and hands over to a person when it should.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "count",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_agent__text_3",
+        "text": "2 public repos",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-live"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_agent_links_0"
+        ],
+        "component": "Column",
+        "id": "ac_agent__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-label",
+              "tag": "div"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_agent__text_4",
+        "text": "Public repositories",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_agent_chips_0",
+          "ac_agent_chips_1"
+        ],
+        "component": "Column",
+        "id": "ac_agent__column_3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos-wrap"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_agent__text_4",
+          "ac_agent__column_3"
+        ],
+        "component": "Column",
+        "id": "ac_agent__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-row",
+              "id": "agent"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_agent__text_1",
+          "ac_agent__text_2",
+          "ac_agent__text_3",
+          "ac_agent__column_1",
+          "ac_agent__column_2"
+        ],
+        "component": "Column",
+        "id": "ac_agent",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_agent_links_0__text_1",
+        "text": "About Agent ↗",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/agent"
+            },
+            "name": "open"
+          }
+        },
+        "child": "ac_agent_links_0__text_1",
+        "component": "Button",
+        "id": "ac_agent_links_0",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/agent",
+              "tag": "span",
+              "title": "Multi-tenant AI agent platform — chat channels, connectors, knowledge providers and licensing."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_agent_chips_0",
+        "text": "agent",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/care-bus-agents",
+              "tag": "span",
+              "title": "Customer-care agents on Redis Streams, with a console, an admin API and demo backends."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_agent_chips_1",
+        "text": "care-bus-agents",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_commonpractice__text_1",
+        "text": "Common Practice",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_commonpractice__text_2",
+        "text": "Kaizen for knowledge work: report bottlenecks, build solutions, vote and ship.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "count",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_commonpractice__text_3",
+        "text": "1 public repo",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-live"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_commonpractice_links_0"
+        ],
+        "component": "Column",
+        "id": "ac_commonpractice__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-label",
+              "tag": "div"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_commonpractice__text_4",
+        "text": "Public repositories",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_commonpractice_chips_0"
+        ],
+        "component": "Column",
+        "id": "ac_commonpractice__column_3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos-wrap"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_commonpractice__text_4",
+          "ac_commonpractice__column_3"
+        ],
+        "component": "Column",
+        "id": "ac_commonpractice__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-row",
+              "id": "commonpractice"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_commonpractice__text_1",
+          "ac_commonpractice__text_2",
+          "ac_commonpractice__text_3",
+          "ac_commonpractice__column_1",
+          "ac_commonpractice__column_2"
+        ],
+        "component": "Column",
+        "id": "ac_commonpractice",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_commonpractice_links_0__text_1",
+        "text": "The book ↗",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "https://nonagentic.ai/book"
+            },
+            "name": "open"
+          }
+        },
+        "child": "ac_commonpractice_links_0__text_1",
+        "component": "Button",
+        "id": "ac_commonpractice_links_0",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/commonpractice",
+              "tag": "span",
+              "title": "Kaizen for knowledge work — people post challenges, compose solutions, vote and ship."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_commonpractice_chips_0",
+        "text": "commonpractice",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding__text_1",
+        "text": "Coding platform",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding__text_2",
+        "text": "Static analysis, security scanning and sandboxed test execution across languages.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "count",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding__text_3",
+        "text": "18 public repos",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-live"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [],
+        "component": "Column",
+        "id": "ac_coding__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-label",
+              "tag": "div"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding__text_4",
+        "text": "Public repositories",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_coding_chips_0",
+          "ac_coding_chips_1",
+          "ac_coding_chips_2",
+          "ac_coding_chips_3",
+          "ac_coding_chips_4",
+          "ac_coding_chips_5",
+          "ac_coding_chips_6",
+          "ac_coding_chips_7",
+          "ac_coding_chips_8",
+          "ac_coding_chips_9",
+          "ac_coding_chips_10",
+          "ac_coding_chips_11",
+          "ac_coding_chips_12",
+          "ac_coding_chips_13",
+          "ac_coding_chips_14",
+          "ac_coding_chips_15",
+          "ac_coding_chips_16",
+          "ac_coding_chips_17"
+        ],
+        "component": "Column",
+        "id": "ac_coding__column_3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos-wrap"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_coding__text_4",
+          "ac_coding__column_3"
+        ],
+        "component": "Column",
+        "id": "ac_coding__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-row",
+              "id": "coding"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_coding__text_1",
+          "ac_coding__text_2",
+          "ac_coding__text_3",
+          "ac_coding__column_1",
+          "ac_coding__column_2"
+        ],
+        "component": "Column",
+        "id": "ac_coding",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding",
+              "tag": "span",
+              "title": "Sandboxed code-check service — queues jobs over HTTP and runs each in an isolated Pod."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_0",
+        "text": "coding",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-ai",
+              "tag": "span",
+              "title": "AI analysis and test-intelligence service for the coding platform."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_1",
+        "text": "coding-ai",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-analysis",
+              "tag": "span",
+              "title": "Multi-language static analysis — AST, complexity, architecture and clone detection."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_2",
+        "text": "coding-analysis",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-client",
+              "tag": "span",
+              "title": "Shared library for the coding-* services: models, auth, database helpers and HTTP clients."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_3",
+        "text": "coding-client",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-containers",
+              "tag": "span",
+              "title": "Repository workspace service with an isolated Docker or Kubernetes runtime."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_4",
+        "text": "coding-containers",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-gateway",
+              "tag": "span",
+              "title": "API gateway — routing, graph storage, validation, cache and job orchestration."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_5",
+        "text": "coding-gateway",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-github",
+              "tag": "span",
+              "title": "GitHub integration — webhooks, fork and PR workflows, automated PR validation."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_6",
+        "text": "coding-github",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-realtime",
+              "tag": "span",
+              "title": "WebSocket gateway that streams code-analysis results to IDE clients."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_7",
+        "text": "coding-realtime",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-repo-jobs",
+              "tag": "span",
+              "title": "Durable queue and worker for bulk dependency upgrades across repositories."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_8",
+        "text": "coding-repo-jobs",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-security",
+              "tag": "span",
+              "title": "Static security analysis — vulnerabilities, dependency CVEs and sandbox configs."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_9",
+        "text": "coding-security",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/coding-testing",
+              "tag": "span",
+              "title": "Test orchestration — dispatches runs to language-specific executors and stores results."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_10",
+        "text": "coding-testing",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/cpp-test-executor",
+              "tag": "span",
+              "title": "Sandboxed C++ test execution with coverage, static analysis and memory checking."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_11",
+        "text": "cpp-test-executor",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/csharp-test-executor",
+              "tag": "span",
+              "title": "Sandboxed C# and .NET test execution with coverage, formatting and security scans."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_12",
+        "text": "csharp-test-executor",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/go-test-executor",
+              "tag": "span",
+              "title": "Sandboxed Go test execution in a throwaway directory."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_13",
+        "text": "go-test-executor",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/java-test-executor",
+              "tag": "span",
+              "title": "Sandboxed Java test execution — Maven or Gradle, JaCoCo and static analysis."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_14",
+        "text": "java-test-executor",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/javascript-test-executor",
+              "tag": "span",
+              "title": "Sandboxed JavaScript and TypeScript test execution — Jest in an isolated directory."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_15",
+        "text": "javascript-test-executor",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/python-test-executor",
+              "tag": "span",
+              "title": "Sandboxed Python test execution — pytest plus structured static-analysis results."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_16",
+        "text": "python-test-executor",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/rust-test-executor",
+              "tag": "span",
+              "title": "Sandboxed Rust test execution — cargo test, clippy, llvm-cov, audit and fmt."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_coding_chips_17",
+        "text": "rust-test-executor",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference__text_1",
+        "text": "Inference & models",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference__text_2",
+        "text": "An OpenAI- and Anthropic-compatible inference server for Apple Silicon, plus the registry, evaluation and sampling around it.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "count",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference__text_3",
+        "text": "7 public repos",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-live"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [],
+        "component": "Column",
+        "id": "ac_inference__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-label",
+              "tag": "div"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference__text_4",
+        "text": "Public repositories",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_inference_chips_0",
+          "ac_inference_chips_1",
+          "ac_inference_chips_2",
+          "ac_inference_chips_3",
+          "ac_inference_chips_4",
+          "ac_inference_chips_5",
+          "ac_inference_chips_6"
+        ],
+        "component": "Column",
+        "id": "ac_inference__column_3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos-wrap"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_inference__text_4",
+          "ac_inference__column_3"
+        ],
+        "component": "Column",
+        "id": "ac_inference__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-row",
+              "id": "inference"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_inference__text_1",
+          "ac_inference__text_2",
+          "ac_inference__text_3",
+          "ac_inference__column_1",
+          "ac_inference__column_2"
+        ],
+        "component": "Column",
+        "id": "ac_inference",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/mlx_inference",
+              "tag": "span",
+              "title": "OpenAI- and Anthropic-compatible inference server for Apple Silicon, built on MLX."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference_chips_0",
+        "text": "mlx_inference",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/mlx_api",
+              "tag": "span",
+              "title": "Apple-silicon inference API — embeddings, reranking, OCR, transcription and vision."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference_chips_1",
+        "text": "mlx_api",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/model-registry",
+              "tag": "span",
+              "title": "Central catalog of model versions and routing table for an inference cluster."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference_chips_2",
+        "text": "model-registry",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/model-evaluator",
+              "tag": "span",
+              "title": "Validates models on ground-truth samples — runs, scoring and an approval gate."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference_chips_3",
+        "text": "model-evaluator",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/data-collector",
+              "tag": "span",
+              "title": "Training-sample collector for inference traffic — deduplication and JSONL export."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference_chips_4",
+        "text": "data-collector",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/training-data-generator",
+              "tag": "span",
+              "title": "Builds chat-format JSONL training sets from validated samples."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference_chips_5",
+        "text": "training-data-generator",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/worker_management",
+              "tag": "span",
+              "title": "Worker lifecycle, model registry, licence and billing enforcement."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_inference_chips_6",
+        "text": "worker_management",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n__text_1",
+        "text": "n8n nodes",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n__text_2",
+        "text": "Community nodes for the services we run: Planka, Keycloak, Prometheus/Loki/Grafana, workflows and artifact storage.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "count",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n__text_3",
+        "text": "5 public repos",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-live"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_n8n_links_0"
+        ],
+        "component": "Column",
+        "id": "ac_n8n__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-label",
+              "tag": "div"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n__text_4",
+        "text": "Public repositories",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_n8n_chips_0",
+          "ac_n8n_chips_1",
+          "ac_n8n_chips_2",
+          "ac_n8n_chips_3",
+          "ac_n8n_chips_4"
+        ],
+        "component": "Column",
+        "id": "ac_n8n__column_3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos-wrap"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_n8n__text_4",
+          "ac_n8n__column_3"
+        ],
+        "component": "Column",
+        "id": "ac_n8n__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-row",
+              "id": "n8n"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_n8n__text_1",
+          "ac_n8n__text_2",
+          "ac_n8n__text_3",
+          "ac_n8n__column_1",
+          "ac_n8n__column_2"
+        ],
+        "component": "Column",
+        "id": "ac_n8n",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n_links_0__text_1",
+        "text": "About the nodes ↗",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/n8n-nodes"
+            },
+            "name": "open"
+          }
+        },
+        "child": "ac_n8n_links_0__text_1",
+        "component": "Button",
+        "id": "ac_n8n_links_0",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/n8n-nodes-artifacts",
+              "tag": "span",
+              "title": "n8n community node for the Artifact Service API."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n_chips_0",
+        "text": "n8n-nodes-artifacts",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/n8n-nodes-keycloak",
+              "tag": "span",
+              "title": "n8n community node for users, clients and OAuth tokens in Keycloak."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n_chips_1",
+        "text": "n8n-nodes-keycloak",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/n8n-nodes-observability",
+              "tag": "span",
+              "title": "n8n community node for Prometheus, Loki, Grafana, Pushgateway and OTLP."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n_chips_2",
+        "text": "n8n-nodes-observability",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/n8n-nodes-planka",
+              "tag": "span",
+              "title": "n8n community node for the Planka kanban board."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n_chips_3",
+        "text": "n8n-nodes-planka",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/n8n-nodes-workflows",
+              "tag": "span",
+              "title": "n8n community node for workflows and executions on a running n8n instance."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_n8n_chips_4",
+        "text": "n8n-nodes-workflows",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform__text_1",
+        "text": "Platform & developer tools",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform__text_2",
+        "text": "The storage, licensing, MCP, delivery and CI plumbing the estate runs on.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "count",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform__text_3",
+        "text": "16 public repos",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-live"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [],
+        "component": "Column",
+        "id": "ac_platform__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-label",
+              "tag": "div"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform__text_4",
+        "text": "Public repositories",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_platform_chips_0",
+          "ac_platform_chips_1",
+          "ac_platform_chips_2",
+          "ac_platform_chips_3",
+          "ac_platform_chips_4",
+          "ac_platform_chips_5",
+          "ac_platform_chips_6",
+          "ac_platform_chips_7",
+          "ac_platform_chips_8",
+          "ac_platform_chips_9",
+          "ac_platform_chips_10",
+          "ac_platform_chips_11",
+          "ac_platform_chips_12",
+          "ac_platform_chips_13",
+          "ac_platform_chips_14",
+          "ac_platform_chips_15",
+          "ac_platform_chips_16"
+        ],
+        "component": "Column",
+        "id": "ac_platform__column_3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repos-wrap"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_platform__text_4",
+          "ac_platform__column_3"
+        ],
+        "component": "Column",
+        "id": "ac_platform__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-row",
+              "id": "platform"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_platform__text_1",
+          "ac_platform__text_2",
+          "ac_platform__text_3",
+          "ac_platform__column_1",
+          "ac_platform__column_2"
+        ],
+        "component": "Column",
+        "id": "ac_platform",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/artifact_service",
+              "tag": "span",
+              "title": "Multi-tenant artifact storage and retrieval — FastAPI and PostgreSQL."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_0",
+        "text": "artifact_service",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/storage_service",
+              "tag": "span",
+              "title": "FastAPI proxy for MinIO and S3-compatible object storage."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_1",
+        "text": "storage_service",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/nonagenticai_mcp_server",
+              "tag": "span",
+              "title": "Executable catalog MCP server — tenant-scoped tool discovery and invocation."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_2",
+        "text": "nonagenticai_mcp_server",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/license-authz",
+              "tag": "span",
+              "title": "Envoy ext_authz licence enforcement with trusted tenant headers."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_3",
+        "text": "license-authz",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/license-validator",
+              "tag": "span",
+              "title": "License validation for n8n custom modules with caching."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_4",
+        "text": "license-validator",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/billing-service",
+              "tag": "span",
+              "title": "Metering, invoices and tenant billing for the estate."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_5",
+        "text": "billing-service",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/api_client_generator",
+              "tag": "span",
+              "title": "OpenAPI 3.x to Pydantic v2 client generator with a CLI."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_6",
+        "text": "api_client_generator",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/strata_ingest",
+              "tag": "span",
+              "title": "Document ingestion — files and URLs into markdown bundles with pluggable OCR."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_7",
+        "text": "strata_ingest",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/strata_rag",
+              "tag": "span",
+              "title": "Multi-tenant RAG service — pgvector search, HNSW and tenant-scoped stores."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_8",
+        "text": "strata_rag",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/fr",
+              "tag": "span",
+              "title": "Control plane and communication hub for an autonomous-agent workflow system."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_9",
+        "text": "fr",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/portoser",
+              "tag": "span",
+              "title": "Declarative service registry, web UI and MCP server for Docker across hosts."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_10",
+        "text": "portoser",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/lean4-prover",
+              "tag": "span",
+              "title": "Lean 4 formal verification as a REST API."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_11",
+        "text": "lean4-prover",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/unlimited-svg",
+              "tag": "span",
+              "title": "HTTP front and MLX engine for Unlimited-SVG on Apple Silicon — an image in, editable SVG out."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_12",
+        "text": "unlimited-svg",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/requirements_management",
+              "tag": "span",
+              "title": "Requirements, architecture principles and ADRs with full-text and semantic search."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_13",
+        "text": "requirements_management",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/ci-workflows",
+              "tag": "span",
+              "title": "Reusable GitHub Actions workflows for the public repositories."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_14",
+        "text": "ci-workflows",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/repo-template",
+              "tag": "span",
+              "title": "Starting point for a public repository — licence, community files, CI and guards."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_15",
+        "text": "repo-template",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/template-rust-service",
+              "tag": "span",
+              "title": "GitHub template for Rust services — CI, image, lint, test and release."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_16",
+        "text": "template-rust-service",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "app-list"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ac_conveyor",
+          "ac_agent",
+          "ac_commonpractice",
+          "ac_coding",
+          "ac_inference",
+          "ac_n8n",
+          "ac_platform"
+        ],
+        "component": "Column",
+        "id": "root",
+        "justify": "start"
+      }
+    ],
+    "metadata": {
+      "extensions": {
+        "direction": "ltr",
+        "locale": "en"
+      }
+    },
+    "surfaceId": "applications-en"
+  },
+  "version": "1.0"
+}

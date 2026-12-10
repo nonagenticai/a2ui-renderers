@@ -1,0 +1,6 @@
+node_modules/
+.dart_tool/
+build/
+.gradle/
+*.xcuserstate
+.DS_Store

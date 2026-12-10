@@ -1,0 +1,22 @@
+{
+  "name": "@nonagenticai/a2ui-renderer-lit",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@a2ui/lit": "0.17.0",
+    "@a2ui/web_core": "0.17.0",
+    "lit": "^3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "jsdom": "^31.1.0",
+    "typescript": "6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
