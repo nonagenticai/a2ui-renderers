@@ -43,6 +43,13 @@ still renders a valid tree.
 - It does not define a new catalog. The fixtures use the A2UI 1.0 Basic Catalog.
 - It makes no claim about an SDK whose test does not run here.
 
+## CI
+
+`.github/workflows/web.yml` (React/Lit/Angular), `flutter.yml` and `compose.yml`
+run on GitHub-hosted runners for `main` and `master`. All three are green on the
+latest main commit. The Compose job installs Android SDK 37.1 and runs the
+Robolectric tests on a JVM; no emulator is used.
+
 ## Notes per platform
 
 - **Flutter**: `flutter test` renders `fixtures/home-hero.json` through
