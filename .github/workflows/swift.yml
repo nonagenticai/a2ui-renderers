@@ -1,0 +1,13 @@
+name: swift core
+on:
+  push: { branches: [main, master] }
+  pull_request: { branches: [main, master] }
+jobs:
+  test:
+    runs-on: macos-14
+    defaults:
+      run:
+        working-directory: swift
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test

@@ -22,7 +22,7 @@ A host that cannot resolve or run its upstream package in CI is recorded as
 | `web/lit` | `@a2ui/lit` | 0.17.0 | vitest + jsdom | **PASS** (2 tests) |
 | `web/angular` | `@a2ui/angular` | 0.17.0 | `ng test` (vitest runner) | **PASS** (2 tests) |
 | `flutter/` | `a2ui_flutter` | 0.6.0 | `flutter test` | **BLOCKED locally** — `flutter: not installed on this host`; CI host is the next step |
-| `swift/` | `A2UISwiftUI` | v0.13.0+swift | `swift test` | see note |
+| `swift/` | `A2UISwiftCore` + `BasicCatalog` | v0.13.0+swift | `swift build` locally; `swift test` on macos-14 CI | **BUILD PASS** — XCTest is absent under Command Line Tools, so the test runs in CI |
 | `compose/` | `androidx.compose.material3:material3-a2ui` | 1.0.0-alpha03 | instrumented test | **BLOCKED** — needs Android SDK + emulator, absent here; the POM resolves (HTTP 200) but `androidx.a2ui.compose:compose:1.0.0-alpha03` does **not** (HTTP 404) |
 
 Protocol version: A2UI **1.0**. The renderer packages are 0.17.x while the
@@ -48,9 +48,13 @@ still renders a valid tree.
 - **Flutter**: the package is published (pub.dev 0.6.0) and ships a v1.0
   `basicCatalog()`; the host can only be proven where Flutter exists. Recorded
   blocked here with the exactly-run command, not claimed.
-- **SwiftUI**: the upstream tag `v0.13.0+swift` has a root `Package.swift`, so it
-  is SPM-consumable; a host is a small `swift test` package once time is spent on
-  it. Not claimed until its test runs.
+- **SwiftUI adapter**: the tag `v0.13.0+swift` has a root `Package.swift` and the
+  core products build here. The `A2UISwiftUI` product does **not** build with
+  Command Line Tools alone (`external macro implementation type
+  'SwiftUIMacros.EntryMacro' could not be found`), so the host pins the core
+  products and the SwiftUI view layer is unclaimed until it builds under Xcode.
+  Similarly, `swift test` needs XCTest, which CLT does not ship; the test target
+  runs on `macos-14` in CI.
 - **Compose**: `material3-a2ui:1.0.0-alpha03` is the real coordinate (200);
   `androidx.a2ui.compose:compose:1.0.0-alpha03` is not (404). A host needs an
   Android SDK and emulator, which this fleet does not have; the test would be an
