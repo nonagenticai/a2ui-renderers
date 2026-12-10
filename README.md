@@ -56,7 +56,10 @@ still renders a valid tree.
   Similarly, `swift test` needs XCTest, which CLT does not ship. A `macos-14`
   workflow was added and cancelled by the platform before any step ran (two
   attempts, `conclusion: cancelled`, `steps: []`), so this repository does not
-  claim the Swift test — only `swift build`.
+  claim the Swift test — only `swift build`. The adapter investigation of
+  2026-12-10 (exact commands, first/last errors, root cause and the unblock
+  paths) is in [`swift/README.md`](swift/README.md); its status is still
+  **BLOCKED**.
 - **Compose**: `material3-a2ui:1.0.0-alpha03` is the real coordinate (200);
   `androidx.a2ui.compose:compose:1.0.0-alpha03` is not (404). A host needs an
   Android SDK and emulator, which this fleet does not have; the test would be an
