@@ -21,7 +21,7 @@ A host that cannot resolve or run its upstream package in CI is recorded as
 | `web/react` | `@a2ui/react` | 0.17.0 | vitest + jsdom | **PASS** (3 tests) |
 | `web/lit` | `@a2ui/lit` | 0.17.0 | vitest + jsdom | **PASS** (2 tests) |
 | `web/angular` | `@a2ui/angular` | 0.17.0 | `ng test` (vitest runner) | **PASS** (2 tests) |
-| `flutter/` | `a2ui_flutter` | 0.6.0 | `flutter test` | **BLOCKED locally** — `flutter: not installed on this host`; CI host is the next step |
+| `flutter/` | `a2ui_flutter` | 0.6.0 (Flutter 3.50.2) | `flutter test` | **PASS** (1 widget test: fixture text + Button action) |
 | `swift/` | `A2UISwiftCore` + `BasicCatalog` | v0.13.0+swift | `swift build` | **BUILD PASS** — `swift test` needs XCTest (Command Line Tools has none); a macos-14 CI job was cancelled by the platform before running any step, so the test is unclaimed |
 | `compose/` | `androidx.compose.material3:material3-a2ui` | 1.0.0-alpha03 | `./gradlew test` (Robolectric, JVM) | **PASS** (2 tests) — fixture components render, Button action reaches `outboundEvents`; alpha03 itself accepts only v0.9 envelopes, so the fixture's v1.0 envelope is rejected (proven by the second test) and the test down-converts the envelope. See [`compose/README.md`](compose/README.md) |
 
@@ -45,9 +45,9 @@ still renders a valid tree.
 
 ## Notes per platform
 
-- **Flutter**: the package is published (pub.dev 0.6.0) and ships a v1.0
-  `basicCatalog()`; the host can only be proven where Flutter exists. Recorded
-  blocked here with the exactly-run command, not claimed.
+- **Flutter**: `flutter test` renders `fixtures/home-hero.json` through
+  `a2ui_flutter` 0.6.0 (Flutter 3.50.2): the known text is found and the
+  fixture Button dispatches `open` with its URL.
 - **SwiftUI adapter**: the tag `v0.13.0+swift` has a root `Package.swift` and the
   core products build here. The `A2UISwiftUI` product does **not** build with
   Command Line Tools alone (`external macro implementation type
