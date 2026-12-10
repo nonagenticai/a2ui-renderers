@@ -56,7 +56,6 @@ still renders a valid tree.
   Similarly, `swift test` needs XCTest, which CLT does not ship. A `macos-14`
   workflow was added and cancelled by the platform before any step ran (two
   attempts, `conclusion: cancelled`, `steps: []`), so this repository does not
-
   claim the Swift test — only `swift build`.
 - **SwiftUI adapter**: the 2026-12-10 investigation (exact commands, errors, root cause, unblock paths) is in [
   `swift/README.md`](swift/README.md); its status is **BLOCKED** — CLT ships no
