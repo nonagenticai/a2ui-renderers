@@ -56,7 +56,11 @@ still renders a valid tree.
   Similarly, `swift test` needs XCTest, which CLT does not ship. A `macos-14`
   workflow was added and cancelled by the platform before any step ran (two
   attempts, `conclusion: cancelled`, `steps: []`), so this repository does not
+
   claim the Swift test — only `swift build`.
+- **SwiftUI adapter**: the 2026-12-10 investigation (exact commands, errors, root cause, unblock paths) is in [
+  `swift/README.md`](swift/README.md); its status is **BLOCKED** — CLT ships no
+  `libSwiftUIMacros`.
 - **Compose**: `androidx.compose.material3:material3-a2ui:1.0.0-alpha03` is the
   real coordinate (`androidx.a2ui.compose:compose` is 404). It renders on a JVM
   under Robolectric (no emulator); AGP 9.3.1 and compileSdk 37.1 are required
