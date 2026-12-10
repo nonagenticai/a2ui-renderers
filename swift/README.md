@@ -5,7 +5,7 @@ Two levels, two different statuses:
 | Piece | Status |
 |---|---|
 | `A2UISwiftCore` + `BasicCatalog` (this package's `Host` target) | **BUILD PASS** — `swift build` completes |
-| `A2UISwiftUI` (the upstream SwiftUI adapter) | **STATUS BLOCKED** with Command Line Tools only |
+| `A2UISwiftUI` (the upstream SwiftUI adapter) | **BUILD PASS with `SwiftUIMacrosCompat/`** (see 2026-12-10 update); without the shim it is still blocked |
 | `swift test` (the existing XCTest target) | **STATUS BLOCKED** — XCTest is not in CLT |
 
 Toolchain: Apple Swift 6.3.3 (swiftlang-6.3.3.1.3), `xcode-select -p` =
@@ -117,6 +117,53 @@ assertion for the fixture's root node.
 
 ```bash
 cd swift && swift build                 # PASS (core only)
-cd swift && swift build --target A2UISwiftUI   # BLOCKED, errors above
-./SwiftUIMacrosCompat/build.sh          # experiment; see README
+cd swift && swift build --target A2UISwiftUI   # BLOCKED without the shim
 ```
+
+## Update 2026-12-10 — SOLVED with `SwiftUIMacrosCompat/`
+
+The earlier 603-vs-604 inference was wrong. The CLT 6.3.3 plugin server links
+against the toolchain's swift-syntax under a **renamed module namespace**:
+
+```bash
+otool -L /Library/Developer/CommandLineTools/usr/lib/swift/host/libSwiftInProcPluginServer.dylib
+#   @rpath/XcodeDefault/../libSwiftSyntaxMacros.dylib  (and SwiftSyntax, Parser, ...)
+nm -gU .../host/libSwiftSyntax.dylib | grep -c '\$s11SwiftSyntax'          # 0
+nm -gU .../host/libSwiftSyntax.dylib | grep -c '\$s19CompilerSwiftSyntax'  # 33850
+```
+
+Stock swift-syntax modules are named `SwiftSyntax`, so a plugin built against
+any stock release emits `_$s11SwiftSyntax…` references that exist nowhere in
+the toolchain — the earlier flat-namespace failures. `ReplacingChildData` is
+present in 603.0.2; its absence from the dylib was the same rename, not a
+version gap. The matching source is swift-syntax tag **603.0.2** (`79e4b74`,
+2026-06-05, three days before the CLT binaries).
+
+Two further requirements, both proven by experiment:
+
+- **Library evolution.** The toolchain dylibs are resilient. Modules compiled
+  without `-enable-library-evolution` load and expand, then crash in
+  `SyntaxProtocol.raw` on the first AST access.
+- **Swift 5 language mode.** With evolution on, Swift 6 mode rejects switches
+  over the now-resilient enums (`@unknown default` is required); the toolchain's
+  own build compiles in Swift 5 mode, where they are warnings.
+
+`SwiftUIMacrosCompat/` contains `EntryMacro.swift` (peer `__Key_<name>:
+EnvironmentKey` + get/set accessors) and `build-shim.sh`, which clones
+swift-syntax 603.0.2, generates the `Compiler*` modules (excluding
+`Documentation.docc` snippets), and links the macro **dynamically** against the
+toolchain's own dylibs.
+
+```bash
+cd swift
+./SwiftUIMacrosCompat/build-shim.sh            # -> /tmp/a2ui-swiftui-shim/libSwiftUIMacros.dylib
+swift build --target A2UISwiftUI \
+  -Xswiftc -load-plugin-library -Xswiftc /tmp/a2ui-swiftui-shim/libSwiftUIMacros.dylib
+# Build of target: 'A2UISwiftUI' complete! (25.32s)
+```
+
+`swift build` for the core stays green; the shim is only needed for the
+SwiftUI targets. A `SwiftUIMacrosCompat`-built Adapter is a workaround, not
+Xcode; the supported path remains an Xcode toolchain that ships
+`libSwiftUIMacros.dylib`.
+
