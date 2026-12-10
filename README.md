@@ -23,6 +23,7 @@ A host that cannot resolve or run its upstream package in CI is recorded as
 | `web/angular` | `@a2ui/angular` | 0.17.0 | `ng test` (vitest runner) | **PASS** (2 tests) |
 | `flutter/` | `a2ui_flutter` | 0.6.0 (Flutter 3.50.2) | `flutter test` | **PASS** (1 widget test: fixture text + Button action) |
 | `swift/` | `A2UISwiftCore` + `BasicCatalog` | v0.13.0+swift | `swift build` | **BUILD PASS** — `swift test` needs XCTest (Command Line Tools has none); a macos-14 CI job was cancelled by the platform before running any step, so the test is unclaimed |
+| `swift/SwiftUIHost/` | `A2UISwiftUI` (upstream adapter) | v0.13.0+swift | `SwiftUIRenderCheck` (executable; CLT has no test framework) | **RENDER PASS** — the adapter renders `home-hero` to a 600×800 PNG containing the hero copy and both Buttons. Built under CLT with the locally built `SwiftUIMacrosCompat` shim; recorded, not in CI |
 | `compose/` | `androidx.compose.material3:material3-a2ui` | 1.0.0-alpha03 | `./gradlew test` (Robolectric, JVM) | **PASS** (2 tests) — fixture components render, Button action reaches `outboundEvents`; alpha03 itself accepts only v0.9 envelopes, so the fixture's v1.0 envelope is rejected (proven by the second test) and the test down-converts the envelope. See [`compose/README.md`](compose/README.md) |
 
 Protocol version: A2UI **1.0**. The renderer packages are 0.17.x while the
@@ -55,13 +56,15 @@ Robolectric tests on a JVM; no emulator is used.
 - **Flutter**: `flutter test` renders `fixtures/home-hero.json` through
   `a2ui_flutter` 0.6.0 (Flutter 3.50.2): the known text is found and the
   fixture Button dispatches `open` with its URL.
-- **SwiftUI adapter**: the core products build (`swift build`); the `A2UISwiftUI`
-  product does **not** with Command Line Tools alone — `external macro
-  implementation type 'SwiftUIMacros.EntryMacro' could not be found`, because CLT
-  ships no `libSwiftUIMacros`. `swift test` also needs XCTest, absent under CLT.
-  The 2026-12-10 investigation (commands, errors, root cause, unblock paths) is in
-  [`swift/README.md`](swift/README.md); status **BLOCKED** until Xcode or a
-  603.x-built plugin exists.
+- **SwiftUI adapter**: the core products build (`swift build`); `A2UISwiftUI`
+  also builds under CLT **with the locally built `SwiftUIMacrosCompat` shim**
+  (`@Entry`, the `-enable-library-evolution` + Swift 5 mode requirements and the
+  renamed `CompilerSwiftSyntax*` namespace are in [`swift/README.md`](swift/README.md)).
+  `swift/SwiftUIHost/` then renders `home-hero` through the upstream `Surface`
+  view: `SwiftUIRenderCheck` writes a 600×800 PNG with the hero copy and both
+  Buttons. Xcode remains the supported toolchain, CLT has no XCTest or Swift
+  Testing module, and the macos-14 CI job never starts — so this is a recorded
+  proof, not a CI gate.
 - **Compose**: `androidx.compose.material3:material3-a2ui:1.0.0-alpha03` is the
   real coordinate (`androidx.a2ui.compose:compose` is 404). It renders on a JVM
   under Robolectric (no emulator); AGP 9.3.1 and compileSdk 37.1 are required
@@ -78,8 +81,8 @@ Robolectric tests on a JVM; no emulator is used.
 cd web/react && bun install && bun run test   # same shape in web/lit, web/angular
 # flutter
 cd flutter && flutter test
-# swift
-cd swift && swift test
+# swift (core; the XCTest target cannot run under CLT)
+cd swift && swift build
 # compose
 cd compose && ./gradlew test
 ```
