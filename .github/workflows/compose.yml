@@ -20,6 +20,11 @@ jobs:
           # platforms;android-37.1 and build-tools;37.0.0 (AGP 9.3.1 needs compileSdk 37.1).
           ANDROID_HOME="$RUNNER_TEMP/android-sdk"
           echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
+          # The ubuntu-latest image pre-sets ANDROID_SDK_ROOT to its own SDK.
+          # Gradle refuses to start when the two point at different trees
+          # (measured run 48634529054: "Several environment variables ... contain
+          # different paths to the SDK"). Pin both at the same path.
+          echo "ANDROID_SDK_ROOT=$ANDROID_HOME" >> "$GITHUB_ENV"
           curl -fsSL -o "$RUNNER_TEMP/cmdline-tools.zip" \
             https://dl.google.com/android/repository/commandlinetools-linux-15859902_latest.zip
           mkdir -p "$ANDROID_HOME/cmdline-tools"
