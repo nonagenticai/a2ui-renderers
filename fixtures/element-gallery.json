@@ -1,0 +1,1184 @@
+{
+  "createSurface": {
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "head__text_1",
+        "text": "The element language",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "head__text_2",
+        "text": "Every element the agent can pull up",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section-head"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "head__text_1",
+          "head__text_2"
+        ],
+        "component": "Column",
+        "id": "head",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "call__text_1",
+        "text": "Rendered here, now",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "call__text_2",
+        "text": "Everything below is the site's own macro language, compiled offline like the rest of this page — and the same elements the studio's agent composes in a conversation.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section section-callout callout callout-note",
+              "tag": "section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "call__text_1",
+          "call__text_2"
+        ],
+        "component": "Column",
+        "id": "call",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "th"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "h1",
+        "text": "Host",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "th"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "h2",
+        "text": "Version",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "th"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "h3",
+        "text": "Proof",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "table-row",
+              "tag": "tr"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "r1_cells_0",
+          "r1_cells_1",
+          "r1_cells_2"
+        ],
+        "component": "Column",
+        "id": "r1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r1_cells_0",
+        "text": "React",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r1_cells_1",
+        "text": "0.17.0",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r1_cells_2",
+        "text": "Fixture renders",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "table-row",
+              "tag": "tr"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "r2_cells_0",
+          "r2_cells_1",
+          "r2_cells_2"
+        ],
+        "component": "Column",
+        "id": "r2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r2_cells_0",
+        "text": "Lit",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r2_cells_1",
+        "text": "0.17.0",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r2_cells_2",
+        "text": "Fixture renders",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "table-row",
+              "tag": "tr"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "r3_cells_0",
+          "r3_cells_1",
+          "r3_cells_2"
+        ],
+        "component": "Column",
+        "id": "r3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r3_cells_0",
+        "text": "Angular",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r3_cells_1",
+        "text": "0.17.0",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r3_cells_2",
+        "text": "Fixture renders",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "table-row",
+              "tag": "tr"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "r4_cells_0",
+          "r4_cells_1",
+          "r4_cells_2"
+        ],
+        "component": "Column",
+        "id": "r4",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r4_cells_0",
+        "text": "Flutter",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r4_cells_1",
+        "text": "0.6.0",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r4_cells_2",
+        "text": "Renders + action",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "table-row",
+              "tag": "tr"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "r5_cells_0",
+          "r5_cells_1",
+          "r5_cells_2"
+        ],
+        "component": "Column",
+        "id": "r5",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r5_cells_0",
+        "text": "SwiftUI",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r5_cells_1",
+        "text": "0.13.0",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r5_cells_2",
+        "text": "Recorded render",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "table-row",
+              "tag": "tr"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "r6_cells_0",
+          "r6_cells_1",
+          "r6_cells_2"
+        ],
+        "component": "Column",
+        "id": "r6",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r6_cells_0",
+        "text": "Compose",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r6_cells_1",
+        "text": "alpha03",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r6_cells_2",
+        "text": "v0.9 envelopes only",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tbl__text_1",
+        "text": "Table",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tbl__text_2",
+        "text": "Where the surfaces render",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "thead"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "tbl_head_0"
+        ],
+        "component": "Column",
+        "id": "tbl__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "tbody"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "component": "Column",
+        "id": "tbl__column_3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "data-table",
+              "tag": "table"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "tbl__column_2",
+          "tbl__column_3"
+        ],
+        "component": "Column",
+        "id": "tbl__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tbl__text_3",
+        "text": "The html presentation extension is ignored by every upstream host; the Basic Catalog components still draw.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section section-table"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "tbl__text_1",
+          "tbl__text_2",
+          "tbl__column_1",
+          "tbl__text_3"
+        ],
+        "component": "Column",
+        "id": "tbl",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "table-head",
+              "tag": "tr"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "h1",
+          "h2",
+          "h3"
+        ],
+        "component": "Column",
+        "id": "tbl_head_0",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "b1__text_1",
+        "text": "Sections",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-fill w-100",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [],
+        "component": "Column",
+        "id": "b1__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-track",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "b1__column_2"
+        ],
+        "component": "Column",
+        "id": "b1__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-value",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "b1__text_2",
+        "text": "100",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-row",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "b1__text_1",
+          "b1__column_1",
+          "b1__text_2"
+        ],
+        "component": "Column",
+        "id": "b1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "b2__text_1",
+        "text": "Copy",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-fill w-100",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [],
+        "component": "Column",
+        "id": "b2__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-track",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "b2__column_2"
+        ],
+        "component": "Column",
+        "id": "b2__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-value",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "b2__text_2",
+        "text": "100",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-row",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "b2__text_1",
+          "b2__column_1",
+          "b2__text_2"
+        ],
+        "component": "Column",
+        "id": "b2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "b3__text_1",
+        "text": "Theme and language",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-fill w-100",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [],
+        "component": "Column",
+        "id": "b3__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-track",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "b3__column_2"
+        ],
+        "component": "Column",
+        "id": "b3__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-value",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "b3__text_2",
+        "text": "100",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-row",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "b3__text_1",
+          "b3__column_1",
+          "b3__text_2"
+        ],
+        "component": "Column",
+        "id": "b3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "b4__text_1",
+        "text": "Raw HTML or CSS",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-fill w-0",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [],
+        "component": "Column",
+        "id": "b4__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-track",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "b4__column_2"
+        ],
+        "component": "Column",
+        "id": "b4__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-value",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "b4__text_2",
+        "text": "0",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-row",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "b4__text_1",
+          "b4__column_1",
+          "b4__text_2"
+        ],
+        "component": "Column",
+        "id": "b4",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "chart__text_1",
+        "text": "Boundary",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "chart__text_2",
+        "text": "What the agent can author",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bar-chart",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "b1",
+          "b2",
+          "b3",
+          "b4"
+        ],
+        "component": "Column",
+        "id": "chart__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "chart__text_3",
+        "text": "The page model, never the site's source: a component cannot run code.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section section-chart"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "chart__text_1",
+          "chart__text_2",
+          "chart__column_1",
+          "chart__text_3"
+        ],
+        "component": "Column",
+        "id": "chart",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "value",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "s1__text_1",
+        "text": "16",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "s1__text_2",
+        "text": "element families",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "stat"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "s1__text_1",
+          "s1__text_2"
+        ],
+        "component": "Column",
+        "id": "s1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "value",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "s2__text_1",
+        "text": "10",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "s2__text_2",
+        "text": "languages",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "stat"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "s2__text_1",
+          "s2__text_2"
+        ],
+        "component": "Column",
+        "id": "s2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "value",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "s3__text_1",
+        "text": "1.0",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "s3__text_2",
+        "text": "A2UI protocol",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "stat"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "s3__text_1",
+          "s3__text_2"
+        ],
+        "component": "Column",
+        "id": "s3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "stats"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "component": "Column",
+        "id": "stats",
+        "justify": "start"
+      },
+      {
+        "children": [
+          "head",
+          "call",
+          "tbl",
+          "chart",
+          "stats"
+        ],
+        "component": "Column",
+        "id": "root"
+      }
+    ],
+    "metadata": {
+      "extensions": {
+        "direction": "ltr",
+        "locale": "en"
+      }
+    },
+    "surfaceId": "element-gallery-en"
+  },
+  "version": "1.0"
+}

@@ -18,9 +18,9 @@ A host that cannot resolve or run its upstream package in CI is recorded as
 
 | Host | SDK | Version | Test | Status |
 |---|---|---|---|---|---|
-| `web/react` | `@a2ui/react` | 0.17.0 | vitest + jsdom | **PASS** (3 tests) |
-| `web/lit` | `@a2ui/lit` | 0.17.0 | vitest + jsdom | **PASS** (2 tests) |
-| `web/angular` | `@a2ui/angular` | 0.17.0 | `ng test` (vitest runner) | **PASS** (2 tests) |
+| `web/react` | `@a2ui/react` | 0.17.0 | vitest + jsdom | **PASS** (4 tests) |
+| `web/lit` | `@a2ui/lit` | 0.17.0 | vitest + jsdom | **PASS** (3 tests) |
+| `web/angular` | `@a2ui/angular` | 0.17.0 | `ng test` (vitest runner) | **PASS** (3 tests) |
 | `flutter/` | `a2ui_flutter` | 0.6.0 (Flutter 3.50.2) | `flutter test` | **PASS** (1 widget test: fixture text + Button action) |
 | `swift/` | `A2UISwiftCore` + `BasicCatalog` | v0.13.0+swift | `swift build` | **BUILD PASS** — `swift test` needs XCTest (Command Line Tools has none); a macos-14 CI job was cancelled by the platform before running any step, so the test is unclaimed |
 | `swift/SwiftUIHost/` | `A2UISwiftUI` (upstream adapter) | v0.13.0+swift | `SwiftUIRenderCheck` (executable; CLT has no test framework) | **RENDER PASS** — the adapter renders `home-hero` to a 600×800 PNG containing the hero copy and both Buttons. Built under CLT with the locally built `SwiftUIMacrosCompat` shim; recorded, not in CI |
@@ -31,10 +31,11 @@ protocol is 1.0; the fixtures carry `"version": "1.0"` and the Basic Catalog id.
 
 ## Fixtures
 
-`book-editions.json`, `home-hero.json` and `applications.json` are copied
+`book-editions.json`, `home-hero.json`, `applications.json` and `element-gallery.json` are copied
 byte-for-byte from the live site's committed artefacts
 (`nonagenticai/nonagentic_homepage`, `assets/a2ui/en/`). They exercise Text,
-Column, Row, Card, Image, Button, List, and the site's presentation extension
+Column, Row, Card, Image, Button, List (and, in `element-gallery`, the table, callout and
+chart compositions), and the site's presentation extension
 (`component["@metadata"].extensions.html`) — a host that ignores the extension
 still renders a valid tree.
 

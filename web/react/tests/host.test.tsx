@@ -34,3 +34,12 @@ test('applications: 118 components render, including repo links', async () => {
   await waitFor(() => expect(container.textContent).toContain('Conveyor'));
   expect(container.textContent).toContain('Public repositories');
 });
+
+test('element-gallery: the new element families render upstream (table, callout, chart)', async () => {
+  const { container } = render(<Host messages={fixture('element-gallery')} />);
+  await waitFor(() => expect(container.textContent).toContain('Where the surfaces render'));
+  expect(container.textContent).toContain('Rendered here, now');
+  expect(container.textContent).toContain('What the agent can author');
+  expect(container.textContent).toContain('Compose');
+  expect(container.textContent).toContain('16');
+});

@@ -82,4 +82,21 @@ describe('A2UI upstream Angular renderer', () => {
     expect(f.nativeElement.textContent).toContain('Nederlands');
     expect(f.nativeElement.textContent).toContain('Request the book');
   });
+
+  it('renders the new element families: table, callout and chart', async () => {
+    const message = fixture('element-gallery');
+    const { service } = setup();
+    service.processMessages(message);
+    const f = TestBed.createComponent(SurfaceComponent);
+    f.componentRef.setInput('surfaceId', message.createSurface.surfaceId);
+    f.detectChanges();
+    await TestBed.inject(ApplicationRef).whenStable();
+    f.detectChanges();
+    await new Promise(resolve => setTimeout(resolve, 0));
+    f.detectChanges();
+    expect(f.nativeElement.textContent).toContain('Where the surfaces render');
+    expect(f.nativeElement.textContent).toContain('Rendered here, now');
+    expect(f.nativeElement.textContent).toContain('What the agent can author');
+    expect(f.nativeElement.textContent).toContain('16');
+  });
 });
