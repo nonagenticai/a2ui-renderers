@@ -28,3 +28,13 @@ test('book-editions resolves its data model', async () => {
   await vi.waitFor(() => expect(container.textContent).toContain('Nederlands'));
   expect(container.textContent).toContain('Request the book');
 });
+
+test('element-gallery renders the table, callout and chart', async () => {
+  const container = document.createElement('div');
+  document.body.appendChild(container);
+  mount(container, fixture('element-gallery'));
+  await vi.waitFor(() => expect(container.textContent).toContain('Where the surfaces render'));
+  expect(container.textContent).toContain('Rendered here, now');
+  expect(container.textContent).toContain('What the agent can author');
+  expect(container.textContent).toContain('16');
+});
