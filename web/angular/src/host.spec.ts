@@ -97,6 +97,8 @@ describe('A2UI upstream Angular renderer', () => {
     expect(f.nativeElement.textContent).toContain('Where the surfaces render');
     expect(f.nativeElement.textContent).toContain('Rendered here, now');
     expect(f.nativeElement.textContent).toContain('What the agent can author');
-    expect(f.nativeElement.textContent).toContain('16');
+    expect(f.nativeElement.textContent).toContain('100');
+    expect(f.nativeElement.textContent).toContain('Common Practice');
+    expect(f.nativeElement.textContent).toContain('Read the book');
   });
 });

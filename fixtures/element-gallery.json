@@ -171,7 +171,7 @@
         },
         "component": "Text",
         "id": "r1_cells_1",
-        "text": "0.17.0",
+        "text": "0.17.1",
         "variant": "body"
       },
       {
@@ -229,7 +229,7 @@
         },
         "component": "Text",
         "id": "r2_cells_1",
-        "text": "0.17.0",
+        "text": "0.17.1",
         "variant": "body"
       },
       {
@@ -287,7 +287,7 @@
         },
         "component": "Text",
         "id": "r3_cells_1",
-        "text": "0.17.0",
+        "text": "0.18.0",
         "variant": "body"
       },
       {
@@ -332,7 +332,7 @@
         },
         "component": "Text",
         "id": "r4_cells_0",
-        "text": "Flutter",
+        "text": "web_core",
         "variant": "body"
       },
       {
@@ -345,7 +345,7 @@
         },
         "component": "Text",
         "id": "r4_cells_1",
-        "text": "0.6.0",
+        "text": "0.18.0",
         "variant": "body"
       },
       {
@@ -358,7 +358,7 @@
         },
         "component": "Text",
         "id": "r4_cells_2",
-        "text": "Renders + action",
+        "text": "Paired with React/Lit 0.17.1",
         "variant": "body"
       },
       {
@@ -390,7 +390,7 @@
         },
         "component": "Text",
         "id": "r5_cells_0",
-        "text": "SwiftUI",
+        "text": "Flutter",
         "variant": "body"
       },
       {
@@ -403,7 +403,7 @@
         },
         "component": "Text",
         "id": "r5_cells_1",
-        "text": "0.13.0",
+        "text": "0.6.0",
         "variant": "body"
       },
       {
@@ -416,7 +416,7 @@
         },
         "component": "Text",
         "id": "r5_cells_2",
-        "text": "Recorded render",
+        "text": "Renders + action",
         "variant": "body"
       },
       {
@@ -448,7 +448,7 @@
         },
         "component": "Text",
         "id": "r6_cells_0",
-        "text": "Compose",
+        "text": "SwiftUI",
         "variant": "body"
       },
       {
@@ -461,7 +461,7 @@
         },
         "component": "Text",
         "id": "r6_cells_1",
-        "text": "alpha03",
+        "text": "0.13.0",
         "variant": "body"
       },
       {
@@ -474,6 +474,64 @@
         },
         "component": "Text",
         "id": "r6_cells_2",
+        "text": "Recorded render",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "table-row",
+              "tag": "tr"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "r7_cells_0",
+          "r7_cells_1",
+          "r7_cells_2"
+        ],
+        "component": "Column",
+        "id": "r7",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r7_cells_0",
+        "text": "Compose",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r7_cells_1",
+        "text": "alpha03",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "td"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "r7_cells_2",
         "text": "v0.9 envelopes only",
         "variant": "body"
       },
@@ -535,7 +593,8 @@
           "r3",
           "r4",
           "r5",
-          "r6"
+          "r6",
+          "r7"
         ],
         "component": "Column",
         "id": "tbl__column_3",
@@ -1018,7 +1077,7 @@
         },
         "component": "Text",
         "id": "s1__text_1",
-        "text": "16",
+        "text": "35",
         "variant": "body"
       },
       {
@@ -1161,11 +1220,3571 @@
         "justify": "start"
       },
       {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "nav-brand",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "nav__text_1",
+        "text": "Nonagentic",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "nav-links"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "nav_links_0",
+          "nav_links_1"
+        ],
+        "component": "Row",
+        "id": "nav__row_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "nav-bar"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "nav__text_1",
+          "nav__row_2",
+          "nav_cta"
+        ],
+        "component": "Row",
+        "id": "nav__row_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section nav",
+              "tag": "header"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "nav__row_1"
+        ],
+        "component": "Column",
+        "id": "nav",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "nav_links_0__text_1",
+        "text": "Platform",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "nav-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/a2ui"
+            },
+            "name": "open"
+          }
+        },
+        "child": "nav_links_0__text_1",
+        "component": "Button",
+        "id": "nav_links_0",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "nav_links_1__text_1",
+        "text": "Book",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "nav-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/book"
+            },
+            "name": "open"
+          }
+        },
+        "child": "nav_links_1__text_1",
+        "component": "Button",
+        "id": "nav_links_1",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "nav_cta__text_1",
+        "text": "Start",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "nav-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/site-studio"
+            },
+            "name": "open"
+          }
+        },
+        "child": "nav_cta__text_1",
+        "component": "Button",
+        "id": "nav_cta",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h1"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "hero_title_children_0"
+        ],
+        "component": "Column",
+        "id": "hero_title",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "hero_title_children_0",
+        "text": "A language you can talk into being",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "hero_action__text_1",
+        "text": "Open the studio",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-teal btn-lg hero-cta"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/site-studio"
+            },
+            "name": "open"
+          }
+        },
+        "child": "hero_action__text_1",
+        "component": "Button",
+        "id": "hero_action",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "hero-image crop-wide"
+            }
+          }
+        },
+        "component": "Image",
+        "description": "The Common Practice book cover",
+        "fit": "fill",
+        "id": "hero_image",
+        "url": "/assets/book/cover_EN.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "hero__text_1",
+        "text": "A2UI 1.0",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "sub",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "hero__text_2",
+        "text": "Every block below is one macro the agent can compose in a conversation.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "home-actions"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "hero_action"
+        ],
+        "component": "Column",
+        "id": "hero__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "hero__text_3",
+        "text": "Compiled offline; the studio composes the same elements.",
+        "variant": "body"
+      },
+      {
+        "align": "stretch",
+        "children": [
+          "hero__text_1",
+          "hero_title",
+          "hero__text_2",
+          "hero__column_1",
+          "hero__text_3",
+          "hero_image"
+        ],
+        "component": "Column",
+        "id": "hero",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "gallery-item"
+            }
+          }
+        },
+        "component": "Image",
+        "description": "An emergent pattern from the game-of-life walk",
+        "fit": "fill",
+        "id": "gal1",
+        "url": "/assets/blog/conveyor-as-a-game-of-life/emergent-pattern.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "gallery-item"
+            }
+          }
+        },
+        "component": "Image",
+        "description": "A throughput test figure",
+        "fit": "fill",
+        "id": "gal2",
+        "url": "/assets/blog/the-goal-is-throughput/throughput-test.svg",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "gallery",
+              "tag": "div"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "gal1",
+          "gal2"
+        ],
+        "component": "Column",
+        "id": "gallery",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "form-field",
+              "name": "email"
+            }
+          }
+        },
+        "component": "TextField",
+        "id": "ff1",
+        "label": "Email",
+        "placeholder": "hello@yourbakery.nl",
+        "value": {
+          "@path": "/form/form/email"
+        },
+        "variant": "shortText"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "form-field",
+              "name": "message"
+            }
+          }
+        },
+        "component": "TextField",
+        "id": "ff2",
+        "label": "What do you need?",
+        "placeholder": "",
+        "value": {
+          "@path": "/form/form/message"
+        },
+        "variant": "longText"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "fsub__text_1",
+        "text": "Send",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-teal form-submit"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/site-studio"
+            },
+            "name": "open"
+          }
+        },
+        "child": "fsub__text_1",
+        "component": "Button",
+        "id": "fsub",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "form__text_1",
+        "text": "Talk to us",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "form__text_2",
+        "text": "Tell us what to build",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "form__text_3",
+        "text": "We answer within a day.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section section-form form-card"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "form__text_1",
+          "form__text_2",
+          "ff1",
+          "ff2",
+          "fsub",
+          "form__text_3"
+        ],
+        "component": "Column",
+        "id": "form",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "product-image crop-wide"
+            }
+          }
+        },
+        "component": "Image",
+        "description": "The Dutch edition of the book",
+        "fit": "fill",
+        "id": "pimg",
+        "url": "/assets/book/cover_NL.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "pcta__text_1",
+        "text": "Request a copy",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn product-cta"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/book"
+            },
+            "name": "open"
+          }
+        },
+        "child": "pcta__text_1",
+        "component": "Button",
+        "id": "pcta",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "product-badge",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "p1__text_1",
+        "text": "Available now",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "product-name",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "p1__text_2",
+        "text": "Common Practice",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "product-desc",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "p1__text_3",
+        "text": "Ten languages, one source",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "product-price",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "p1__text_4",
+        "text": "Free",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "product-card"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "pimg",
+          "p1__text_1",
+          "p1__text_2",
+          "p1__text_3",
+          "p1__text_4",
+          "pcta"
+        ],
+        "component": "Column",
+        "id": "p1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "products__text_1",
+        "text": "Catalogue",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "products__text_2",
+        "text": "A visual product grid",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "product-grid"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "p1"
+        ],
+        "component": "Column",
+        "id": "products__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "products__text_3",
+        "text": "Prices and badges are visitor facts, never invented.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section section-products"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "products__text_1",
+          "products__text_2",
+          "products__column_1",
+          "products__text_3"
+        ],
+        "component": "Column",
+        "id": "products",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "download-title",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "d1__text_1",
+        "text": "Read the book",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "download-desc",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "d1__text_2",
+        "text": "The full text, in your browser",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "download-meta",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "d1__text_3",
+        "text": "Web",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "d1__text_4",
+        "text": "Download",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn download-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/book"
+            },
+            "name": "open"
+          }
+        },
+        "child": "d1__text_4",
+        "component": "Button",
+        "id": "d1__button_1",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "download-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "d1__text_1",
+          "d1__text_2",
+          "d1__text_3",
+          "d1__button_1"
+        ],
+        "component": "Column",
+        "id": "d1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "downloads__text_1",
+        "text": "Take it with you",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "downloads__text_2",
+        "text": "Downloads",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "download-list"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "d1"
+        ],
+        "component": "Column",
+        "id": "downloads__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section section-downloads"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "downloads__text_1",
+          "downloads__text_2",
+          "downloads__column_1"
+        ],
+        "component": "Column",
+        "id": "downloads",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "media-image crop-wide"
+            }
+          }
+        },
+        "component": "Image",
+        "description": "The Common Practice book cover",
+        "fit": "fill",
+        "id": "img",
+        "url": "/assets/book/cover_EN.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "media__text_1",
+        "text": "Media",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "media__text_2",
+        "text": "An image beside the copy",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "media__text_3",
+        "text": "The same element the studio's agent places, with the crop and the accent it chose.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "media-copy"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "media__text_1",
+          "media__text_2",
+          "media__text_3",
+          "media_action"
+        ],
+        "component": "Column",
+        "id": "media__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section media-split"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "img",
+          "media__column_1"
+        ],
+        "component": "Column",
+        "id": "media",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "media_action__text_1",
+        "text": "See the studio",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-lg hero-cta"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/site-studio"
+            },
+            "name": "open"
+          }
+        },
+        "child": "media_action__text_1",
+        "component": "Button",
+        "id": "media_action",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "logo-name",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "li1__text_1",
+        "text": "Nonagentic",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "logo-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "li1_image",
+          "li1__text_1"
+        ],
+        "component": "Column",
+        "id": "li1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "logo-image"
+            }
+          }
+        },
+        "component": "Image",
+        "description": "The Nonagentic word-mark",
+        "fit": "fill",
+        "id": "li1_image",
+        "url": "/assets/og-default.png",
+        "variant": "mediumFeature"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "logo-name",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "li2__text_1",
+        "text": "Borealis",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "logo-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "li2__text_1"
+        ],
+        "component": "Column",
+        "id": "li2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "logo-title",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "logos__text_1",
+        "text": "Logos",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "logo-row"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "li1",
+          "li2"
+        ],
+        "component": "Row",
+        "id": "logos__row_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section logo-strip"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "logos__text_1",
+          "logos__row_1"
+        ],
+        "component": "Column",
+        "id": "logos",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "banner-text",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "banner__text_1",
+        "text": "A banner is one announcement and one action.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section banner banner-note"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "banner__text_1",
+          "banner_action"
+        ],
+        "component": "Column",
+        "id": "banner",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "banner_action__text_1",
+        "text": "Read the protocol",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-lg hero-cta"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/a2ui"
+            },
+            "name": "open"
+          }
+        },
+        "child": "banner_action__text_1",
+        "component": "Button",
+        "id": "banner_action",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "team-name",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tm__text_1",
+        "text": "Noor Haddad",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "team-role",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tm__text_2",
+        "text": "Head of delivery",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tm__text_3",
+        "text": "A short biography.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "team-card"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "tm__text_1",
+          "tm__text_2",
+          "tm__text_3"
+        ],
+        "component": "Column",
+        "id": "tm",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "team__text_1",
+        "text": "Team",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "team__text_2",
+        "text": "People in a grid",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "team-grid"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "tm"
+        ],
+        "component": "Row",
+        "id": "team__row_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section team-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "team__text_1",
+          "team__text_2",
+          "team__row_1"
+        ],
+        "component": "Column",
+        "id": "team",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-name",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mi1__text_1",
+        "text": "Sourdough",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-desc",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mi1__text_2",
+        "text": "Long-fermented rye.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-tag",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mi1__text_3",
+        "text": "vegan",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-price",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mi1__text_4",
+        "text": "6.50",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "mi1__text_1",
+          "mi1__text_2",
+          "mi1__text_3",
+          "mi1__text_4"
+        ],
+        "component": "Column",
+        "id": "mi1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-name",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mi2__text_1",
+        "text": "Cinnamon bun",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-desc",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mi2__text_2",
+        "text": "Baked every morning.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-price",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mi2__text_3",
+        "text": "3.20",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "mi2__text_1",
+          "mi2__text_2",
+          "mi2__text_3"
+        ],
+        "component": "Column",
+        "id": "mi2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "menu__text_1",
+        "text": "Menu",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "menu__text_2",
+        "text": "A menu with real prices",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-groups"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "menu_groups_0"
+        ],
+        "component": "Column",
+        "id": "menu__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "menu__text_3",
+        "text": "Prices in euro.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section menu-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "menu__text_1",
+          "menu__text_2",
+          "menu__column_1",
+          "menu__text_3"
+        ],
+        "component": "Column",
+        "id": "menu",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-group-title",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "menu_groups_0__text_1",
+        "text": "Bread",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-list"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "mi1",
+          "mi2"
+        ],
+        "component": "Column",
+        "id": "menu_groups_0__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "menu-group"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "menu_groups_0__text_1",
+          "menu_groups_0__column_1"
+        ],
+        "component": "Column",
+        "id": "menu_groups_0",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "testimonial-quote",
+              "tag": "blockquote"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "t1__text_1",
+        "text": "The best sourdough in Utrecht.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "testimonial-by",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "t1__text_2",
+        "text": "Noor Haddad",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "testimonial-role",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "t1__text_3",
+        "text": "Regular since 2021",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "testimonial-card"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "t1__text_1",
+          "t1__text_2",
+          "t1__text_3"
+        ],
+        "component": "Column",
+        "id": "t1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "testimonials__text_1",
+        "text": "People",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "testimonials__text_2",
+        "text": "What our regulars say",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "testimonial-grid"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "t1"
+        ],
+        "component": "Column",
+        "id": "testimonials__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section testimonial-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "testimonials__text_1",
+          "testimonials__text_2",
+          "testimonials__column_1"
+        ],
+        "component": "Column",
+        "id": "testimonials",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mq1__text_1",
+        "text": "Deeg & Dag",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "marquee-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "mq1__text_1"
+        ],
+        "component": "Column",
+        "id": "mq1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mq2__text_1",
+        "text": "Bakkerij",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "marquee-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "mq2__text_1"
+        ],
+        "component": "Column",
+        "id": "mq2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "mq3__text_1",
+        "text": "Utrecht",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "marquee-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "mq3__text_1"
+        ],
+        "component": "Column",
+        "id": "mq3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "marquee-track"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "mq1",
+          "mq2",
+          "mq3"
+        ],
+        "component": "Column",
+        "id": "marquee__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section marquee-section marquee-slow"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "marquee__column_1"
+        ],
+        "component": "Column",
+        "id": "marquee",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "icon": "check",
+              "icon_class": "ic teal",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "bc1__text_1",
+        "text": "",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "bc1__text_2",
+        "text": "Baked daily",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "bc1__text_3",
+        "text": "Every loaf is mixed and proofed in house.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bento-item size-wide"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "bc1__text_1",
+          "bc1__text_2",
+          "bc1__text_3"
+        ],
+        "component": "Column",
+        "id": "bc1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "icon": "clock",
+              "icon_class": "ic teal",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "bc2__text_1",
+        "text": "",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "bc2__text_2",
+        "text": "Open at seven",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "bc2__text_3",
+        "text": "For the early commuters.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bento-item size-small"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "bc2__text_1",
+          "bc2__text_2",
+          "bc2__text_3"
+        ],
+        "component": "Column",
+        "id": "bc2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "bento__text_1",
+        "text": "Why us",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "bento__text_2",
+        "text": "Small bakery, long ferment",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "bento-grid"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "bc1",
+          "bc2"
+        ],
+        "component": "Column",
+        "id": "bento__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section bento-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "bento__text_1",
+          "bento__text_2",
+          "bento__column_1"
+        ],
+        "component": "Column",
+        "id": "bento",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "article-date",
+              "tag": "time"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ar1__text_1",
+        "text": "2026-12-01",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "article-title",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ar1__text_2",
+        "text": "Why sourdough takes two days",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "article-excerpt",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ar1__text_3",
+        "text": "Long fermentation is the whole trick.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ar1__text_4",
+        "text": "Read more",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn article-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/blog"
+            },
+            "name": "open"
+          }
+        },
+        "child": "ar1__text_4",
+        "component": "Button",
+        "id": "ar1__button_1",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "article-card"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ar1_image",
+          "ar1__text_1",
+          "ar1__text_2",
+          "ar1__text_3",
+          "ar1__button_1"
+        ],
+        "component": "Column",
+        "id": "ar1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "article-image crop-wide"
+            }
+          }
+        },
+        "component": "Image",
+        "description": "A throughput test figure",
+        "id": "ar1_image",
+        "url": "/assets/blog/the-goal-is-throughput/throughput-test.svg"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "article-date",
+              "tag": "time"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ar2__text_1",
+        "text": "2026-11-18",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "article-title",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ar2__text_2",
+        "text": "Rye, explained",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "article-excerpt",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ar2__text_3",
+        "text": "Denser, darker, and worth the wait.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "article-card"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ar2__text_1",
+          "ar2__text_2",
+          "ar2__text_3"
+        ],
+        "component": "Column",
+        "id": "ar2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "articles__text_1",
+        "text": "Journal",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "articles__text_2",
+        "text": "From the bakery notebook",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "articles-grid"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ar1",
+          "ar2"
+        ],
+        "component": "Column",
+        "id": "articles__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "articles__text_3",
+        "text": "New notes every other week.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section articles-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "articles__text_1",
+          "articles__text_2",
+          "articles__column_1",
+          "articles__text_3"
+        ],
+        "component": "Column",
+        "id": "articles",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "vid__text_1",
+        "text": "Watch",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "vid__text_2",
+        "text": "How we shape a loaf",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "icon": "play",
+              "icon_class": "ic video-icon",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "vid__text_3",
+        "text": "",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "vid__text_4",
+        "text": "Play",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "video-frame"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "https://nonagentic.ai/a2ui"
+            },
+            "name": "open"
+          }
+        },
+        "child": "vid__text_4",
+        "component": "Button",
+        "id": "vid__button_1",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "video-stage"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "vid__text_3",
+          "vid__button_1"
+        ],
+        "component": "Column",
+        "id": "vid__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "video-caption",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "vid__text_5",
+        "text": "Three minutes, no music.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section video-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "vid__text_1",
+          "vid__text_2",
+          "vid__column_1",
+          "vid__text_5"
+        ],
+        "component": "Column",
+        "id": "vid",
+        "justify": "start"
+      },
+      {
+        "component": "Text",
+        "id": "map_lab",
+        "text": "Open in maps"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn map-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "https://www.openstreetmap.org/?mlat=52.0907&mlon=5.1214#map=16/52.0907/5.1214"
+            },
+            "name": "open"
+          }
+        },
+        "child": "map_lab",
+        "component": "Button",
+        "id": "maps_link"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "map__text_1",
+        "text": "Visit",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "map__text_2",
+        "text": "Find the bakery",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "icon": "map-pin",
+              "icon_class": "ic map-pin-icon",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "map__text_3",
+        "text": "",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "map-label",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "map__text_4",
+        "text": "Find us",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "map-address",
+              "tag": "address"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "map__text_5",
+        "text": "Bakkerstraat 1, Utrecht",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "map-card"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "map__text_3",
+          "map__text_4",
+          "map__text_5",
+          "maps_link"
+        ],
+        "component": "Column",
+        "id": "map__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "map__text_6",
+        "text": "Closed on Mondays.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section map-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "map__text_1",
+          "map__text_2",
+          "map__column_1",
+          "map__text_6"
+        ],
+        "component": "Column",
+        "id": "map",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-when",
+              "tag": "time"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ag1__text_1",
+        "text": "07:00",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-title",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ag1__text_2",
+        "text": "First bake",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-body",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ag1__text_3",
+        "text": "The ovens come up to temperature.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-who",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ag1__text_4",
+        "text": "The night team",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-where",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ag1__text_5",
+        "text": "Main oven",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ag1__text_1",
+          "ag1__text_2",
+          "ag1__text_3",
+          "ag1__text_4",
+          "ag1__text_5"
+        ],
+        "component": "Column",
+        "id": "ag1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-when",
+              "tag": "time"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ag2__text_1",
+        "text": "09:00",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-title",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ag2__text_2",
+        "text": "Sourdough ready",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-body",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ag2__text_3",
+        "text": "First loaves on the shelf.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-where",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ag2__text_4",
+        "text": "Front counter",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-item"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ag2__text_1",
+          "ag2__text_2",
+          "ag2__text_3",
+          "ag2__text_4"
+        ],
+        "component": "Column",
+        "id": "ag2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "agenda__text_1",
+        "text": "Daily",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "agenda__text_2",
+        "text": "What happens when",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "agenda-list"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ag1",
+          "ag2"
+        ],
+        "component": "Column",
+        "id": "agenda__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "agenda__text_3",
+        "text": "Times shift on Sundays.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section agenda-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "agenda__text_1",
+          "agenda__text_2",
+          "agenda__column_1",
+          "agenda__text_3"
+        ],
+        "component": "Column",
+        "id": "agenda",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "sp1__text_1",
+        "text": "Mixed by hand",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "sp1__text_2",
+        "text": "Every dough is folded by a person, never a machine.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "li"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "sp1__text_3",
+        "text": "Three folds",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "li"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "sp1__text_4",
+        "text": "Overnight proof",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "split-bullets",
+              "tag": "ul"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "sp1__text_3",
+          "sp1__text_4"
+        ],
+        "component": "Column",
+        "id": "sp1__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "split-copy"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "sp1__text_1",
+          "sp1__text_2",
+          "sp1__column_2"
+        ],
+        "component": "Column",
+        "id": "sp1__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "split-row"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "sp1_image",
+          "sp1__column_1"
+        ],
+        "component": "Column",
+        "id": "sp1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "split-image crop-wide"
+            }
+          }
+        },
+        "component": "Image",
+        "description": "An emergent pattern figure",
+        "id": "sp1_image",
+        "url": "/assets/blog/conveyor-as-a-game-of-life/emergent-pattern.png"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "sp2__text_1",
+        "text": "Baked in stone",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "sp2__text_2",
+        "text": "The deck oven holds heat through the whole bake.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "split-copy"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "sp2__text_1",
+          "sp2__text_2"
+        ],
+        "component": "Column",
+        "id": "sp2__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "split-row split-flip"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "sp2__column_1"
+        ],
+        "component": "Column",
+        "id": "sp2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "split__text_1",
+        "text": "Craft",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "split__text_2",
+        "text": "Two things we never automate",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "split-rows"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "sp1",
+          "sp2"
+        ],
+        "component": "Column",
+        "id": "split__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "split__text_3",
+        "text": "The rest is patience.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section split-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "split__text_1",
+          "split__text_2",
+          "split__column_1",
+          "split__text_3"
+        ],
+        "component": "Column",
+        "id": "split",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "hours-day",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ch1__text_1",
+        "text": "Monday to Friday",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "hours-time",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ch1__text_2",
+        "text": "07:00 - 17:00",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "hours-row"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ch1__text_1",
+          "ch1__text_2"
+        ],
+        "component": "Column",
+        "id": "ch1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "hours-day",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ch2__text_1",
+        "text": "Saturday",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "hours-time",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ch2__text_2",
+        "text": "08:00 - 14:00",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "hours-row"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ch2__text_1",
+          "ch2__text_2"
+        ],
+        "component": "Column",
+        "id": "ch2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "contact__text_1",
+        "text": "Visit",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "contact__text_2",
+        "text": "Come by",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "contact-address-text",
+              "tag": "address"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "contact__text_3",
+        "text": "Bakkerstraat 1, Utrecht",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "contact-card contact-address"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "contact__text_3"
+        ],
+        "component": "Column",
+        "id": "contact__column_2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "hours-list"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ch1",
+          "ch2"
+        ],
+        "component": "Column",
+        "id": "contact__column_4",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "contact-card contact-hours"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "contact__column_4"
+        ],
+        "component": "Column",
+        "id": "contact__column_3",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "contact-phone-number",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "contact__text_4",
+        "text": "+31 30 123 4567",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "contact-card contact-phone"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "contact__text_4"
+        ],
+        "component": "Column",
+        "id": "contact__column_5",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "contact-grid"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "contact__column_2",
+          "contact__column_3",
+          "contact__column_5"
+        ],
+        "component": "Column",
+        "id": "contact__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section contact-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "contact__text_1",
+          "contact__text_2",
+          "contact__column_1"
+        ],
+        "component": "Column",
+        "id": "contact",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "countdown-title",
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "count__text_1",
+        "text": "Opening day",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "countdown-date",
+              "datetime": "2026-12-19",
+              "tag": "time"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "count__text_2",
+        "text": "2026-12-19",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "count__text_3",
+        "text": "We open at seven.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section countdown-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "count__text_1",
+          "count__text_2",
+          "count__text_3",
+          "count_action"
+        ],
+        "component": "Column",
+        "id": "count",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "count_action__text_1",
+        "text": "Add to calendar",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-lg hero-cta"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/site-studio"
+            },
+            "name": "open"
+          }
+        },
+        "child": "count_action__text_1",
+        "component": "Button",
+        "id": "count_action",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "footer-name",
+              "tag": "strong"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "fb__text_1",
+        "text": "Nonagentic",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "footer-tagline",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "fb__text_2",
+        "text": "AI, organised.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "footer-brand"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "fb__text_1",
+          "fb__text_2"
+        ],
+        "component": "Column",
+        "id": "fb",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "footer-col-title",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "fc__text_1",
+        "text": "Site",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "footer-links"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "fc_links_0",
+          "fc_links_1"
+        ],
+        "component": "Row",
+        "id": "fc__row_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "footer-col"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "fc__text_1",
+          "fc__row_1"
+        ],
+        "component": "Column",
+        "id": "fc",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "fc_links_0__text_1",
+        "text": "A2UI",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "footer-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/a2ui"
+            },
+            "name": "open"
+          }
+        },
+        "child": "fc_links_0__text_1",
+        "component": "Button",
+        "id": "fc_links_0",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "fc_links_1__text_1",
+        "text": "Studio",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "footer-link"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/site-studio"
+            },
+            "name": "open"
+          }
+        },
+        "child": "fc_links_1__text_1",
+        "component": "Button",
+        "id": "fc_links_1",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "footer-cols"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "fc"
+        ],
+        "component": "Row",
+        "id": "footer__row_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "footer__text_1",
+        "text": "© 2026 Nonagentic BV",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section site-footer",
+              "tag": "footer"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "fb",
+          "footer__row_1",
+          "footer__text_1"
+        ],
+        "component": "Column",
+        "id": "footer",
+        "justify": "start"
+      },
+      {
         "children": [
           "head",
           "call",
+          "hero",
+          "nav",
           "tbl",
           "chart",
+          "media",
+          "gallery",
+          "logos",
+          "banner",
+          "team",
+          "menu",
+          "testimonials",
+          "marquee",
+          "bento",
+          "articles",
+          "vid",
+          "map",
+          "agenda",
+          "split",
+          "form",
+          "products",
+          "downloads",
+          "contact",
+          "count",
+          "footer",
           "stats"
         ],
         "component": "Column",
