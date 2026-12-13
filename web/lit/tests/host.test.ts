@@ -36,5 +36,7 @@ test('element-gallery renders the table, callout and chart', async () => {
   await vi.waitFor(() => expect(container.textContent).toContain('Where the surfaces render'));
   expect(container.textContent).toContain('Rendered here, now');
   expect(container.textContent).toContain('What the agent can author');
-  expect(container.textContent).toContain('16');
+  expect(container.textContent).toContain('100');
+  expect(container.textContent).toContain('Common Practice');
+  expect(container.textContent).toContain('Read the book');
 });
