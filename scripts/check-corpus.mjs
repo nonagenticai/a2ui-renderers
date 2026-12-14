@@ -22,12 +22,30 @@ import { dirname, join } from 'node:path';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const fixtures = join(root, 'fixtures');
 
-const LEAF_FIELDS = {
-  Text: ['tag', 'class', 'text'],
-  Button: ['class'],
-  Image: ['class', 'url', 'description'],
-  Icon: ['class', 'icon', 'icon_class'],
+// Format 2: EVERY node in paint order, wrappers included. A wrapper is
+// {component, tag, class}; a leaf adds the fields its component renders. The
+// 18 Basic Catalog components are the whole vocabulary.
+const NODE_FIELDS = {
+  Column: [],
+  Row: [],
+  Card: [],
+  List: [],
+  Tabs: [],
+  Divider: ['axis'],
+  Text: ['tag', 'text'],
+  Image: ['url', 'description'],
+  Icon: ['icon', 'icon_class'],
+  Video: ['url', 'poster_url', 'description'],
+  AudioPlayer: [],
+  Button: ['event', 'url'],
+  TextField: ['label', 'name', 'placeholder', 'value', 'variant'],
+  CheckBox: ['label', 'name', 'value'],
+  ChoicePicker: ['label', 'name', 'variant', 'display_style', 'value'],
+  Slider: ['label', 'name', 'min', 'max', 'steps', 'value'],
+  DateTimeInput: ['label', 'name', 'enable_date', 'enable_time', 'value'],
 };
+const OPTIONAL_STRING = new Set(['axis', 'event', 'url', 'description', 'icon', 'icon_class', 'placeholder', 'variant', 'display_style', 'value', 'min', 'max', 'steps', 'label', 'name', 'poster_url', 'enable_date', 'enable_time']);
+const ARRAY_FIELDS = new Set(['options']);
 
 const sha256 = path => createHash('sha256').update(readFileSync(path)).digest('hex');
 const parse = path => JSON.parse(readFileSync(path, 'utf8'));
@@ -50,24 +68,45 @@ const onlySig = sigFamilies.filter(name => !specPages.includes(name));
 if (onlySpec.length) fail(`families with a spec but no signature: ${onlySpec.join(', ')}`);
 if (onlySig.length) fail(`families with a signature but no spec: ${onlySig.join(', ')}`);
 
-let leaves = 0;
+if (signatures.format !== 2) fail(`element-signatures.json: expected format 2, got ${JSON.stringify(signatures.format)}`);
+
+let nodes = 0;
 for (const name of sigFamilies) {
   const list = signatures.elements[name];
   if (!Array.isArray(list) || list.length === 0) {
     fail(`${name}: signature is not a non-empty list`);
     continue;
   }
-  leaves += list.length;
-  list.forEach((leaf, index) => {
-    const kind = leaf && leaf.component;
-    if (!(kind in LEAF_FIELDS)) {
-      fail(`${name}[${index}]: unknown leaf component ${JSON.stringify(kind)}`);
+  nodes += list.length;
+  list.forEach((node, index) => {
+    const kind = node && node.component;
+    if (!(kind in NODE_FIELDS)) {
+      fail(`${name}[${index}]: unknown component ${JSON.stringify(kind)}`);
       return;
     }
-    for (const field of LEAF_FIELDS[kind]) {
-      if (typeof leaf[field] !== 'string') {
+    for (const field of ['component', 'class']) {
+      if (typeof node[field] !== 'string') {
         fail(`${name}[${index}] (${kind}): "${field}" must be a string`);
       }
+    }
+    if ('tag' in node && typeof node.tag !== 'string') {
+      fail(`${name}[${index}] (${kind}): "tag" must be a string when present`);
+    }
+    if (['Column', 'Row', 'Card', 'List', 'Tabs'].includes(kind) && typeof node.tag !== 'string') {
+      fail(`${name}[${index}] (${kind}): wrapper "tag" is missing`);
+    }
+    for (const field of NODE_FIELDS[kind]) {
+      if (ARRAY_FIELDS.has(field)) {
+        if (!Array.isArray(node[field])) fail(`${name}[${index}] (${kind}): "${field}" must be an array`);
+      } else if (field in node && typeof node[field] === 'string' && !OPTIONAL_STRING.has(field)) {
+        // numeric/boolean fields (Slider min/max/steps, DateTimeInput enable_*) are
+        // checked for presence only: their JSON type follows the SDK's builder.
+      } else if (!(field in node) && !OPTIONAL_STRING.has(field)) {
+        fail(`${name}[${index}] (${kind}): "${field}" is missing`);
+      }
+    }
+    if (kind === 'Text' && typeof node.text !== 'string') {
+      fail(`${name}[${index}] (Text): "text" must be a string`);
     }
   });
 }
@@ -93,5 +132,5 @@ if (problems.length) {
   process.exit(1);
 }
 console.log(
-  `corpus: ${sigFamilies.length} families, ${leaves} visible leaves, both hashes match SOURCES.md`,
+  `corpus: ${sigFamilies.length} families, ${nodes} nodes (format 2), both hashes match SOURCES.md`,
 );
