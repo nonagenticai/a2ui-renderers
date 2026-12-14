@@ -9,9 +9,9 @@ recorded here so a host's test can prove which surface it rendered.
 | `book-editions.json` | `nonagenticai/nonagentic_homepage` → `assets/a2ui/en/book-editions.json` | `715e0a69c7ad305519f6e2c2ff77be7dcb907c873ba48f75f3697c56361ff822` |
 | `home-hero.json` | same → `assets/a2ui/en/home-hero.json` | `48065a5db783bd9a89a100497b6e1db840e52ab390f854eba429794a1eb86f91` |
 | `applications.json` | same → `assets/a2ui/en/applications.json` | `d2f4fc7f2595d26498227017ab391d95c87cb38e63374eb6a4d27643ac253a7c` |
-| `element-gallery.json` | same → `assets/a2ui/en/element-gallery.json` | `5bf4a42d69270e982afc1dae21a747f677436547c1ce347cc0024587c2801291` |
-| `element-specs.json` | `nonagenticai/chat-bridge` → `tests/fixtures/elements/sections.json` | `4e3da8b4ee9de86d6dbc4d6f4ad5c21ef2a242997e88a3f0c6908e85433faf4a` |
-| `element-signatures.json` | same → `docs/elements/signatures.json` | `5d09960ee4691bda81b7ed3ed544e08fe2adc36f74c6274922596613014a2705` |
+| `element-gallery.json` | same → `assets/a2ui/en/element-gallery.json` | `b7a73ca6920ef6f9bf2c9f683ea9a80e82ee3897ed5cf567efcc7b2a9665cc58` |
+| `element-specs.json` | `nonagenticai/chat-bridge` → `tests/fixtures/elements/sections.json` | `893ca23c807e641b30cd0e2755600fe72d8b49ace825f17929aafedb63d7bc0b` |
+| `element-signatures.json` | same → `docs/elements/signatures.json` | `9717f2b7a01d365a48c5c83cec1095309992e1291a97b2788ddff9ca59b211d6` |
 
 Copied 2026-12-10 from the site repository at the tip of `main` after the
 `a2ui-agent-sdk==0.14.1` regeneration (all 220 artefacts byte-identical).
