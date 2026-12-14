@@ -8,14 +8,15 @@ recorded here so a host's test can prove which surface it rendered.
 |---|---|---|
 | `book-editions.json` | `nonagenticai/nonagentic_homepage` → `assets/a2ui/en/book-editions.json` | `715e0a69c7ad305519f6e2c2ff77be7dcb907c873ba48f75f3697c56361ff822` |
 | `home-hero.json` | same → `assets/a2ui/en/home-hero.json` | `48065a5db783bd9a89a100497b6e1db840e52ab390f854eba429794a1eb86f91` |
-| `applications.json` | same → `assets/a2ui/en/applications.json` | `1b3e8a64bfe8f35647d31c9570d0e40e99a28bcffc38b4677b6db123e9495a30` |
-| `element-gallery.json` | same → `assets/a2ui/en/element-gallery.json` | `e4a67582b6aefe292f91a41c25b3a26ac44fd6e2fdf86d607e268da2d4ffa31d` |
+| `applications.json` | same → `assets/a2ui/en/applications.json` | `d2f4fc7f2595d26498227017ab391d95c87cb38e63374eb6a4d27643ac253a7c` |
+| `element-gallery.json` | same → `assets/a2ui/en/element-gallery.json` | `5bf4a42d69270e982afc1dae21a747f677436547c1ce347cc0024587c2801291` |
 
 Copied 2026-12-10 from the site repository at the tip of `main` after the
 `a2ui-agent-sdk==0.14.1` regeneration (all 220 artefacts byte-identical).
-`element-gallery.json` was refreshed 2026-12-13 from the site's 35-family
-gallery: it now exercises the hero image, products, downloads, the form's
-TextField, and the table, callout and chart compositions.
+`applications.json` and `element-gallery.json` were refreshed 2026-12-14 from
+the site's 36-family gallery: features now carry their icon as a Column
+extension (a visible Icon leaf in parity), and the gallery adds the newsletter
+band. Every fixture hash in this table is the artifact the site serves.
 
 The surfaces use the A2UI 1.0 Basic Catalog
 (`https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json`) and the

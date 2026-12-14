@@ -1077,7 +1077,7 @@
         },
         "component": "Text",
         "id": "s1__text_1",
-        "text": "35",
+        "text": "36",
         "variant": "body"
       },
       {
@@ -2073,6 +2073,134 @@
         ],
         "component": "Column",
         "id": "downloads",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "form-field newsletter-field",
+              "name": "email"
+            }
+          }
+        },
+        "component": "TextField",
+        "id": "nwf",
+        "label": "Email",
+        "placeholder": "you@yourdomain.com",
+        "value": {
+          "@path": "/form/newsletter/email"
+        },
+        "variant": "shortText"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "nws__text_1",
+        "text": "Keep me posted",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-teal newsletter-submit"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/site-studio"
+            },
+            "name": "open"
+          }
+        },
+        "child": "nws__text_1",
+        "component": "Button",
+        "id": "nws",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "newsletter__text_1",
+        "text": "The Saturday list",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "newsletter__text_2",
+        "text": "One email each Friday",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "newsletter-body",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "newsletter__text_3",
+        "text": "The signup band the agent can place; its button submits as an action.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "newsletter__text_4",
+        "text": "Unsubscribe any time.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section newsletter-card"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "newsletter__text_1",
+          "newsletter__text_2",
+          "newsletter__text_3",
+          "nwf",
+          "nws",
+          "newsletter__text_4"
+        ],
+        "component": "Column",
+        "id": "newsletter",
         "justify": "start"
       },
       {
@@ -4782,6 +4910,7 @@
           "form",
           "products",
           "downloads",
+          "newsletter",
           "contact",
           "count",
           "footer",

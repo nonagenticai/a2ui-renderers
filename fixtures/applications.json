@@ -1579,7 +1579,8 @@
           "ac_platform_chips_13",
           "ac_platform_chips_14",
           "ac_platform_chips_15",
-          "ac_platform_chips_16"
+          "ac_platform_chips_16",
+          "ac_platform_chips_17"
         ],
         "component": "Column",
         "id": "ac_platform__column_3",
@@ -1893,6 +1894,22 @@
         "component": "Text",
         "id": "ac_platform_chips_16",
         "text": "template-rust-service",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "repo-chip",
+              "href": "https://github.com/nonagenticai/a2ui-renderers",
+              "tag": "span",
+              "title": "Our committed A2UI surfaces rendered through the protocol’s upstream React, Lit and Angular SDKs."
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ac_platform_chips_17",
+        "text": "a2ui-renderers",
         "variant": "body"
       },
       {
