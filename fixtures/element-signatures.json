@@ -2,6 +2,11 @@
   "elements": {
     "agenda": [
       {
+        "class": "section agenda-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -12,6 +17,16 @@
         "component": "Text",
         "tag": "h2",
         "text": "What happens when"
+      },
+      {
+        "class": "agenda-list",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "agenda-item",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "agenda-when",
@@ -42,6 +57,11 @@
         "component": "Text",
         "tag": "span",
         "text": "Main oven"
+      },
+      {
+        "class": "agenda-item",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "agenda-when",
@@ -76,6 +96,11 @@
     ],
     "articles": [
       {
+        "class": "section articles-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -86,6 +111,21 @@
         "component": "Text",
         "tag": "h2",
         "text": "From the bakery notebook"
+      },
+      {
+        "class": "articles-grid",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "article-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "article-image crop-wide",
@@ -124,6 +164,16 @@
         "text": "Read more"
       },
       {
+        "class": "article-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "article-date",
         "component": "Text",
         "tag": "time",
@@ -150,6 +200,11 @@
     ],
     "banner": [
       {
+        "class": "section banner banner-note",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "banner-text",
         "component": "Text",
         "tag": "p",
@@ -170,6 +225,11 @@
     ],
     "bento": [
       {
+        "class": "section bento-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -182,10 +242,25 @@
         "text": "Small bakery, long ferment"
       },
       {
+        "class": "bento-grid",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "bento-item size-wide",
+        "component": "Card",
+        "tag": ""
+      },
+      {
         "class": "",
-        "component": "Text",
-        "tag": "span",
-        "text": ""
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Icon",
+        "icon": "check",
+        "icon_class": "ic teal"
       },
       {
         "class": "",
@@ -200,10 +275,26 @@
         "text": "Every loaf is mixed and proofed in house."
       },
       {
+        "class": "bento-item size-small",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "span",
         "text": ""
+      },
+      {
+        "class": "",
+        "component": "Icon",
+        "icon": "clock",
+        "icon_class": "ic teal"
       },
       {
         "class": "",
@@ -220,6 +311,11 @@
     ],
     "callout": [
       {
+        "class": "section section-callout callout callout-note",
+        "component": "Column",
+        "tag": "section"
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "h3",
@@ -234,6 +330,11 @@
     ],
     "chart": [
       {
+        "class": "section section-chart",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -246,10 +347,30 @@
         "text": "Where surfaces live"
       },
       {
+        "class": "bar-chart",
+        "component": "Column",
+        "tag": "div"
+      },
+      {
+        "class": "bar-row",
+        "component": "Column",
+        "tag": "div"
+      },
+      {
         "class": "bar-label",
         "component": "Text",
         "tag": "span",
         "text": "Static surfaces"
+      },
+      {
+        "class": "bar-track",
+        "component": "Column",
+        "tag": "div"
+      },
+      {
+        "class": "bar-fill w-100",
+        "component": "Column",
+        "tag": "div"
       },
       {
         "class": "bar-value",
@@ -258,10 +379,25 @@
         "text": "100"
       },
       {
+        "class": "bar-row",
+        "component": "Column",
+        "tag": "div"
+      },
+      {
         "class": "bar-label",
         "component": "Text",
         "tag": "span",
         "text": "Chat cards"
+      },
+      {
+        "class": "bar-track",
+        "component": "Column",
+        "tag": "div"
+      },
+      {
+        "class": "bar-fill w-25",
+        "component": "Column",
+        "tag": "div"
       },
       {
         "class": "bar-value",
@@ -278,6 +414,11 @@
     ],
     "compare": [
       {
+        "class": "section section-compare",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -288,6 +429,21 @@
         "component": "Text",
         "tag": "h2",
         "text": "Static and authored"
+      },
+      {
+        "class": "compare",
+        "component": "Column",
+        "tag": "table"
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": "thead"
+      },
+      {
+        "class": "compare-head",
+        "component": "Column",
+        "tag": "tr"
       },
       {
         "class": "compare-corner",
@@ -308,6 +464,16 @@
         "text": "Studio page"
       },
       {
+        "class": "",
+        "component": "Column",
+        "tag": "tbody"
+      },
+      {
+        "class": "compare-row",
+        "component": "Column",
+        "tag": "tr"
+      },
+      {
         "class": "compare-label",
         "component": "Text",
         "tag": "th",
@@ -324,6 +490,11 @@
         "component": "Text",
         "tag": "td",
         "text": "Conversation"
+      },
+      {
+        "class": "compare-row",
+        "component": "Column",
+        "tag": "tr"
       },
       {
         "class": "compare-label",
@@ -352,6 +523,11 @@
     ],
     "contact": [
       {
+        "class": "section contact-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -364,10 +540,35 @@
         "text": "Come by"
       },
       {
+        "class": "contact-grid",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "contact-card contact-address",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "contact-address-text",
         "component": "Text",
         "tag": "address",
         "text": "Bakkerstraat 1, Utrecht"
+      },
+      {
+        "class": "contact-card contact-hours",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "hours-list",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "hours-row",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "hours-day",
@@ -382,6 +583,11 @@
         "text": "07:00 - 17:00"
       },
       {
+        "class": "hours-row",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "hours-day",
         "component": "Text",
         "tag": "span",
@@ -392,6 +598,11 @@
         "component": "Text",
         "tag": "span",
         "text": "08:00 - 14:00"
+      },
+      {
+        "class": "contact-card contact-phone",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "contact-phone-number",
@@ -407,6 +618,11 @@
       }
     ],
     "countdown": [
+      {
+        "class": "section countdown-section",
+        "component": "Column",
+        "tag": ""
+      },
       {
         "class": "countdown-title",
         "component": "Text",
@@ -440,6 +656,11 @@
     ],
     "cta": [
       {
+        "class": "section cta-band",
+        "component": "Column",
+        "tag": "section"
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "h2",
@@ -450,6 +671,11 @@
         "component": "Text",
         "tag": "p",
         "text": "Order before Thursday evening."
+      },
+      {
+        "class": "home-actions",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "btn btn-teal btn-lg hero-cta",
@@ -466,6 +692,11 @@
     ],
     "downloads": [
       {
+        "class": "section section-downloads",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -476,6 +707,16 @@
         "component": "Text",
         "tag": "h2",
         "text": "Downloads"
+      },
+      {
+        "class": "download-list",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "download-item",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "download-title",
@@ -506,6 +747,11 @@
         "component": "Text",
         "tag": "span",
         "text": "Download"
+      },
+      {
+        "class": "download-item",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "download-title",
@@ -540,6 +786,16 @@
     ],
     "faq": [
       {
+        "class": "element-stack",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "section-head",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -552,6 +808,27 @@
         "text": "Before you visit"
       },
       {
+        "axis": "horizontal",
+        "class": "sep",
+        "component": "Divider",
+        "tag": ""
+      },
+      {
+        "class": "faq",
+        "component": "List",
+        "tag": "div"
+      },
+      {
+        "class": "faq-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "faq-item",
+        "component": "Column",
+        "tag": "details"
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "summary",
@@ -562,6 +839,16 @@
         "component": "Text",
         "tag": "p",
         "text": "Yes, for whole loaves and celebration breads, two days ahead."
+      },
+      {
+        "class": "faq-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "faq-item",
+        "component": "Column",
+        "tag": "details"
       },
       {
         "class": "",
@@ -578,6 +865,16 @@
     ],
     "features": [
       {
+        "class": "element-stack",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "section-head",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -590,7 +887,17 @@
         "text": "Baked the slow way"
       },
       {
+        "class": "features",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "feature",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "",
         "component": "Icon",
         "icon": "check",
         "icon_class": "ic teal"
@@ -606,6 +913,11 @@
         "component": "Text",
         "tag": "p",
         "text": "Every loaf rests two days before it meets the oven."
+      },
+      {
+        "class": "feature",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "feature",
@@ -628,6 +940,16 @@
     ],
     "footer": [
       {
+        "class": "section site-footer",
+        "component": "Column",
+        "tag": "footer"
+      },
+      {
+        "class": "footer-brand",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "footer-name",
         "component": "Text",
         "tag": "strong",
@@ -640,10 +962,25 @@
         "text": "Software that ships every week."
       },
       {
+        "class": "footer-cols",
+        "component": "List",
+        "tag": "div"
+      },
+      {
+        "class": "footer-col",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "footer-col-title",
         "component": "Text",
         "tag": "h3",
         "text": "Product"
+      },
+      {
+        "class": "footer-links",
+        "component": "List",
+        "tag": "div"
       },
       {
         "class": "footer-link",
@@ -670,10 +1007,20 @@
         "text": "Docs"
       },
       {
+        "class": "footer-col",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "footer-col-title",
         "component": "Text",
         "tag": "h3",
         "text": "Company"
+      },
+      {
+        "class": "footer-links",
+        "component": "List",
+        "tag": "div"
       },
       {
         "class": "footer-link",
@@ -708,6 +1055,11 @@
     ],
     "form": [
       {
+        "class": "section section-form form-card",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -718,6 +1070,75 @@
         "component": "Text",
         "tag": "h2",
         "text": "Bread questions"
+      },
+      {
+        "class": "form-field",
+        "component": "TextField",
+        "label": "Email",
+        "name": "email",
+        "placeholder": "you@example.com",
+        "tag": "",
+        "value": "/form/form/email",
+        "variant": "shortText"
+      },
+      {
+        "class": "form-field",
+        "component": "TextField",
+        "label": "What do you need?",
+        "name": "message",
+        "placeholder": "",
+        "tag": "",
+        "value": "/form/form/message",
+        "variant": "longText"
+      },
+      {
+        "class": "form-field form-choice",
+        "component": "ChoicePicker",
+        "display_style": "checkbox",
+        "label": "Bread or pastry",
+        "name": "kind",
+        "options": [
+          {
+            "label": "Bread",
+            "value": "bread"
+          },
+          {
+            "label": "Pastry",
+            "value": "pastry"
+          }
+        ],
+        "tag": "",
+        "value": "/form/form/kind",
+        "variant": "mutuallyExclusive"
+      },
+      {
+        "class": "form-field form-check",
+        "component": "CheckBox",
+        "label": "Can we email you back?",
+        "name": "reply",
+        "tag": "",
+        "value": "/form/form/reply"
+      },
+      {
+        "class": "form-field form-slider",
+        "component": "Slider",
+        "label": "How many loaves?",
+        "max": 20,
+        "min": 1,
+        "name": "loaves",
+        "steps": 1,
+        "tag": "",
+        "value": "/form/form/loaves"
+      },
+      {
+        "class": "form-field form-date",
+        "component": "DateTimeInput",
+        "enable_date": true,
+        "enable_time": false,
+        "label": "Preferred day",
+        "name": "day",
+        "tag": "",
+        "value": "/form/form/day"
       },
       {
         "class": "btn btn-teal form-submit",
@@ -740,10 +1161,25 @@
     ],
     "gallery": [
       {
+        "class": "gallery",
+        "component": "Column",
+        "tag": "div"
+      },
+      {
+        "class": "gallery-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
         "class": "gallery-item",
         "component": "Image",
         "description": "Sourdough cooling on a rack",
         "url": "https://example.com/loaf.jpg"
+      },
+      {
+        "class": "gallery-card",
+        "component": "Card",
+        "tag": ""
       },
       {
         "class": "gallery-item",
@@ -753,6 +1189,11 @@
       }
     ],
     "hero": [
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
+      },
       {
         "class": "eyebrow",
         "component": "Text",
@@ -770,6 +1211,11 @@
         "component": "Text",
         "tag": "p",
         "text": "A small bakery on the corner."
+      },
+      {
+        "class": "home-actions",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "btn btn-teal btn-lg hero-cta",
@@ -798,10 +1244,25 @@
     ],
     "logos": [
       {
+        "class": "section logo-strip",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "logo-title",
         "component": "Text",
         "tag": "p",
         "text": "Trusted by teams at"
+      },
+      {
+        "class": "logo-row",
+        "component": "Row",
+        "tag": ""
+      },
+      {
+        "class": "logo-item",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "logo-image",
@@ -816,10 +1277,20 @@
         "text": "Acme"
       },
       {
+        "class": "logo-item",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "logo-name",
         "component": "Text",
         "tag": "span",
         "text": "Borealis"
+      },
+      {
+        "class": "logo-item",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "logo-name",
@@ -829,6 +1300,11 @@
       }
     ],
     "map": [
+      {
+        "class": "section map-section",
+        "component": "Column",
+        "tag": ""
+      },
       {
         "class": "eyebrow",
         "component": "Text",
@@ -842,10 +1318,15 @@
         "text": "Find the bakery"
       },
       {
+        "class": "map-card",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "",
-        "component": "Text",
-        "tag": "span",
-        "text": ""
+        "component": "Icon",
+        "icon": "locationOn",
+        "icon_class": "ic map-pin-icon"
       },
       {
         "class": "map-label",
@@ -880,16 +1361,41 @@
     ],
     "marquee": [
       {
+        "class": "section marquee-section marquee-slow",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "marquee-track",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "marquee-item",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "span",
         "text": "Deeg & Dag"
       },
       {
+        "class": "marquee-item",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "span",
         "text": "Bakkerij"
+      },
+      {
+        "class": "marquee-item",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "",
@@ -900,10 +1406,20 @@
     ],
     "media": [
       {
+        "class": "section media-split",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "media-image",
         "component": "Image",
         "description": "Sourdough loaves on a wooden counter",
         "url": "https://example.com/bread.jpg"
+      },
+      {
+        "class": "media-copy",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "eyebrow",
@@ -938,6 +1454,11 @@
     ],
     "menu": [
       {
+        "class": "section menu-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -950,10 +1471,24 @@
         "text": "Baked before sunrise"
       },
       {
-        "class": "menu-group-title",
-        "component": "Text",
-        "tag": "h3",
-        "text": "Bread"
+        "class": "menu-tabs",
+        "component": "Tabs",
+        "tag": ""
+      },
+      {
+        "class": "menu-group",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "menu-list",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "menu-item",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "menu-name",
@@ -980,6 +1515,11 @@
         "text": "6.50"
       },
       {
+        "class": "menu-item",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "menu-name",
         "component": "Text",
         "tag": "span",
@@ -998,10 +1538,19 @@
         "text": "3.20"
       },
       {
-        "class": "menu-group-title",
-        "component": "Text",
-        "tag": "h3",
-        "text": "Drinks"
+        "class": "menu-group",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "menu-list",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "menu-item",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "menu-name",
@@ -1030,10 +1579,25 @@
     ],
     "nav": [
       {
+        "class": "section nav",
+        "component": "Column",
+        "tag": "header"
+      },
+      {
+        "class": "nav-bar",
+        "component": "Row",
+        "tag": ""
+      },
+      {
         "class": "nav-brand",
         "component": "Text",
         "tag": "span",
         "text": "Nonagentic"
+      },
+      {
+        "class": "nav-links",
+        "component": "List",
+        "tag": "div"
       },
       {
         "class": "nav-link",
@@ -1074,6 +1638,11 @@
     ],
     "newsletter": [
       {
+        "class": "section newsletter-card",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1090,6 +1659,16 @@
         "component": "Text",
         "tag": "p",
         "text": "Sourdough notes, what is baking, and nothing else."
+      },
+      {
+        "class": "form-field newsletter-field",
+        "component": "TextField",
+        "label": "Email",
+        "name": "email",
+        "placeholder": "you@example.com",
+        "tag": "",
+        "value": "/form/newsletter/email",
+        "variant": "shortText"
       },
       {
         "class": "btn btn-teal newsletter-submit",
@@ -1112,6 +1691,11 @@
     ],
     "pricing": [
       {
+        "class": "section section-pricing",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1122,6 +1706,21 @@
         "component": "Text",
         "tag": "h2",
         "text": "Plans"
+      },
+      {
+        "class": "pricing",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "tier",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "",
@@ -1140,6 +1739,11 @@
         "component": "Text",
         "tag": "span",
         "text": "forever"
+      },
+      {
+        "class": "tier-features",
+        "component": "Column",
+        "tag": "ul"
       },
       {
         "class": "",
@@ -1166,6 +1770,16 @@
         "text": "Start"
       },
       {
+        "class": "tier tier-highlighted",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "h3",
@@ -1176,6 +1790,11 @@
         "component": "Text",
         "tag": "span",
         "text": "Custom"
+      },
+      {
+        "class": "tier-features",
+        "component": "Column",
+        "tag": "ul"
       },
       {
         "class": "",
@@ -1210,6 +1829,11 @@
     ],
     "products": [
       {
+        "class": "section section-products",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1220,6 +1844,21 @@
         "component": "Text",
         "tag": "h2",
         "text": "Bread today"
+      },
+      {
+        "class": "product-grid",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "product-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "product-image crop-wide",
@@ -1264,6 +1903,16 @@
         "text": "Order"
       },
       {
+        "class": "product-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "product-name",
         "component": "Text",
         "tag": "h3",
@@ -1284,6 +1933,11 @@
     ],
     "quote": [
       {
+        "class": "section section-quote quote",
+        "component": "Column",
+        "tag": "figure"
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "blockquote",
@@ -1298,6 +1952,11 @@
     ],
     "split": [
       {
+        "class": "section split-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1310,10 +1969,25 @@
         "text": "Two things we never automate"
       },
       {
+        "class": "split-rows",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "split-row",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "split-image crop-wide",
         "component": "Image",
         "description": "Hands folding dough",
         "url": "https://example.com/split-hands.jpg"
+      },
+      {
+        "class": "split-copy",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "",
@@ -1328,6 +2002,11 @@
         "text": "Every dough is folded by a person, never a machine."
       },
       {
+        "class": "split-bullets",
+        "component": "Column",
+        "tag": "ul"
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "li",
@@ -1338,6 +2017,16 @@
         "component": "Text",
         "tag": "li",
         "text": "Overnight proof"
+      },
+      {
+        "class": "split-row split-flip",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "split-copy",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "",
@@ -1360,6 +2049,16 @@
     ],
     "stats": [
       {
+        "class": "stats",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "stat",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "value",
         "component": "Text",
         "tag": "span",
@@ -1372,6 +2071,11 @@
         "text": "ferment"
       },
       {
+        "class": "stat",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "value",
         "component": "Text",
         "tag": "span",
@@ -1382,6 +2086,11 @@
         "component": "Text",
         "tag": "span",
         "text": "first bake"
+      },
+      {
+        "class": "stat",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "value",
@@ -1398,6 +2107,11 @@
     ],
     "status": [
       {
+        "class": "section section-status",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1408,6 +2122,16 @@
         "component": "Text",
         "tag": "h2",
         "text": "What is live"
+      },
+      {
+        "class": "status-grid",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "status-card",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "pill live",
@@ -1426,6 +2150,11 @@
         "component": "Text",
         "tag": "p",
         "text": "Interactive cards."
+      },
+      {
+        "class": "status-card",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "pill next",
@@ -1448,6 +2177,16 @@
     ],
     "steps": [
       {
+        "class": "element-stack",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "section-head",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1458,6 +2197,16 @@
         "component": "Text",
         "tag": "h2",
         "text": "Three quiet steps"
+      },
+      {
+        "class": "steps",
+        "component": "List",
+        "tag": ""
+      },
+      {
+        "class": "step",
+        "component": "Column",
+        "tag": "li"
       },
       {
         "class": "",
@@ -1472,6 +2221,11 @@
         "text": "Flour, water, salt and time."
       },
       {
+        "class": "step",
+        "component": "Column",
+        "tag": "li"
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "h3",
@@ -1482,6 +2236,11 @@
         "component": "Text",
         "tag": "p",
         "text": "The dough proves in the cold room."
+      },
+      {
+        "class": "step",
+        "component": "Column",
+        "tag": "li"
       },
       {
         "class": "",
@@ -1498,6 +2257,11 @@
     ],
     "table": [
       {
+        "class": "section section-table",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1508,6 +2272,21 @@
         "component": "Text",
         "tag": "h2",
         "text": "Surfaces"
+      },
+      {
+        "class": "data-table",
+        "component": "Column",
+        "tag": "table"
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": "thead"
+      },
+      {
+        "class": "table-head",
+        "component": "Column",
+        "tag": "tr"
       },
       {
         "class": "",
@@ -1523,6 +2302,16 @@
       },
       {
         "class": "",
+        "component": "Column",
+        "tag": "tbody"
+      },
+      {
+        "class": "table-row",
+        "component": "Column",
+        "tag": "tr"
+      },
+      {
+        "class": "",
         "component": "Text",
         "tag": "td",
         "text": "/a2ui"
@@ -1532,6 +2321,11 @@
         "component": "Text",
         "tag": "td",
         "text": "Live"
+      },
+      {
+        "class": "table-row",
+        "component": "Column",
+        "tag": "tr"
       },
       {
         "class": "",
@@ -1554,6 +2348,11 @@
     ],
     "team": [
       {
+        "class": "section team-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1564,6 +2363,21 @@
         "component": "Text",
         "tag": "h2",
         "text": "The team behind the work"
+      },
+      {
+        "class": "team-grid",
+        "component": "Row",
+        "tag": ""
+      },
+      {
+        "class": "team-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "team-image crop-square",
@@ -1590,6 +2404,16 @@
         "text": "Noor has shipped software for twelve years."
       },
       {
+        "class": "team-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "team-name",
         "component": "Text",
         "tag": "h3",
@@ -1600,6 +2424,16 @@
         "component": "Text",
         "tag": "p",
         "text": "Engineering"
+      },
+      {
+        "class": "team-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "team-name",
@@ -1616,6 +2450,11 @@
     ],
     "testimonials": [
       {
+        "class": "section testimonial-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1626,6 +2465,21 @@
         "component": "Text",
         "tag": "h2",
         "text": "What our regulars say"
+      },
+      {
+        "class": "testimonial-grid",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "testimonial-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
       },
       {
         "class": "testimonial-quote",
@@ -1646,6 +2500,16 @@
         "text": "Regular since 2021"
       },
       {
+        "class": "testimonial-card",
+        "component": "Card",
+        "tag": ""
+      },
+      {
+        "class": "",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "testimonial-quote",
         "component": "Text",
         "tag": "blockquote",
@@ -1660,6 +2524,11 @@
     ],
     "timeline": [
       {
+        "class": "section section-timeline",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1670,6 +2539,16 @@
         "component": "Text",
         "tag": "h2",
         "text": "How a page is made"
+      },
+      {
+        "class": "timeline",
+        "component": "Column",
+        "tag": "ol"
+      },
+      {
+        "class": "timeline-step",
+        "component": "Column",
+        "tag": "li"
       },
       {
         "class": "when",
@@ -1690,6 +2569,11 @@
         "text": "You talk."
       },
       {
+        "class": "timeline-step",
+        "component": "Column",
+        "tag": "li"
+      },
+      {
         "class": "when",
         "component": "Text",
         "tag": "span",
@@ -1708,6 +2592,11 @@
         "text": "The bridge compiles."
       },
       {
+        "class": "timeline-step",
+        "component": "Column",
+        "tag": "li"
+      },
+      {
         "class": "",
         "component": "Text",
         "tag": "h3",
@@ -1722,6 +2611,11 @@
     ],
     "video": [
       {
+        "class": "section video-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
         "class": "eyebrow",
         "component": "Text",
         "tag": "span",
@@ -1734,22 +2628,12 @@
         "text": "How we shape a loaf"
       },
       {
-        "class": "",
-        "component": "Text",
-        "tag": "span",
-        "text": ""
-      },
-      {
-        "class": "video-frame",
-        "component": "Button",
-        "event": "open",
-        "url": "https://example.com/shaping"
-      },
-      {
-        "class": "",
-        "component": "Text",
-        "tag": "span",
-        "text": "Play"
+        "class": "video-player",
+        "component": "Video",
+        "description": "How we shape a loaf",
+        "poster_url": "https://example.com/shaping-poster.jpg",
+        "tag": "",
+        "url": "https://example.com/shaping.mp4"
       },
       {
         "class": "video-caption",
@@ -1758,5 +2642,6 @@
         "text": "Three minutes, no music."
       }
     ]
-  }
+  },
+  "format": 2
 }
