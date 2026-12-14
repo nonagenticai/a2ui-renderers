@@ -1,0 +1,1118 @@
+{
+  "source": "site_a2ui/elements/*.express in nonagenticai/nonagentic_homepage",
+  "note": "Canonical content for the macro <-> compiler element contract. signatures.json is a verbatim copy of the homepage's docs/elements/signatures.json (homepage `scripts/element_signatures.py`); `make parity` proves the two copies match.",
+  "pages": {
+    "pricing": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "pricing",
+          "type": "pricing",
+          "eyebrow": "Pricing",
+          "heading": "Plans",
+          "tiers": [
+            {
+              "name": "Community",
+              "price": "Free",
+              "period": "forever",
+              "features": [
+                "One page",
+                "Public link"
+              ],
+              "cta": {
+                "label": "Start",
+                "href": "/site-studio"
+              }
+            },
+            {
+              "name": "Studio",
+              "price": "Custom",
+              "features": [
+                "Private pages",
+                "Email support"
+              ],
+              "cta": {
+                "label": "Talk to us",
+                "href": "/book"
+              },
+              "highlighted": true
+            }
+          ],
+          "note": "No credit card."
+        }
+      ]
+    },
+    "compare": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "compare",
+          "type": "compare",
+          "eyebrow": "Compare",
+          "heading": "Static and authored",
+          "columns": [
+            "Static page",
+            "Studio page"
+          ],
+          "rows": [
+            {
+              "label": "Built by",
+              "cells": [
+                "Build script",
+                "Conversation"
+              ]
+            },
+            {
+              "label": "Lives at",
+              "cells": [
+                "/a2ui",
+                "/p/<slug>"
+              ]
+            }
+          ],
+          "note": "Both are A2UI."
+        }
+      ]
+    },
+    "timeline": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "timeline",
+          "type": "timeline",
+          "eyebrow": "Flow",
+          "heading": "How a page is made",
+          "items": [
+            {
+              "when": "1",
+              "title": "Describe",
+              "body": "You talk."
+            },
+            {
+              "when": "2",
+              "title": "Compile",
+              "body": "The bridge compiles."
+            },
+            {
+              "title": "Publish",
+              "body": "You get a link."
+            }
+          ]
+        }
+      ]
+    },
+    "status": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "status",
+          "type": "status",
+          "eyebrow": "Status",
+          "heading": "What is live",
+          "items": [
+            {
+              "pill": "Live",
+              "title": "Widget",
+              "body": "Interactive cards.",
+              "live": true
+            },
+            {
+              "pill": "Next",
+              "title": "More",
+              "body": "Coming.",
+              "live": false
+            }
+          ]
+        }
+      ]
+    },
+    "table": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "table",
+          "type": "table",
+          "eyebrow": "Table",
+          "heading": "Surfaces",
+          "columns": [
+            "Page",
+            "State"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "/a2ui",
+                "Live"
+              ]
+            },
+            {
+              "cells": [
+                "/site-studio",
+                "Beta"
+              ]
+            }
+          ],
+          "note": "Content, not markup."
+        }
+      ]
+    },
+    "callout": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "callout",
+          "type": "callout",
+          "tone": "note",
+          "title": "Preview only",
+          "body": "Only your browser sees this page until you publish."
+        }
+      ]
+    },
+    "chart": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "chart",
+          "type": "chart",
+          "eyebrow": "Chart",
+          "heading": "Where surfaces live",
+          "items": [
+            {
+              "label": "Static surfaces",
+              "value": 100
+            },
+            {
+              "label": "Chat cards",
+              "value": 25
+            }
+          ],
+          "note": "Share of the site's surfaces."
+        }
+      ]
+    },
+    "nav": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "nav",
+          "type": "nav",
+          "brand": "Nonagentic",
+          "links": [
+            {
+              "label": "Platform",
+              "href": "https://example.com/platform"
+            },
+            {
+              "label": "Pricing",
+              "href": "https://example.com/pricing"
+            }
+          ],
+          "cta": {
+            "label": "Get started",
+            "href": "https://example.com/start"
+          }
+        }
+      ]
+    },
+    "footer": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "footer",
+          "type": "footer",
+          "brand": "Nonagentic",
+          "tagline": "Software that ships every week.",
+          "columns": [
+            {
+              "title": "Product",
+              "links": [
+                {
+                  "label": "Platform",
+                  "href": "https://example.com/platform"
+                },
+                {
+                  "label": "Docs",
+                  "href": "https://example.com/docs"
+                }
+              ]
+            },
+            {
+              "title": "Company",
+              "links": [
+                {
+                  "label": "Careers",
+                  "href": "https://example.com/careers"
+                },
+                {
+                  "label": "Contact",
+                  "href": "https://example.com/contact"
+                }
+              ]
+            }
+          ],
+          "note": "© 2026 Nonagentic BV"
+        }
+      ]
+    },
+    "logos": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "logos",
+          "type": "logos",
+          "title": "Trusted by teams at",
+          "items": [
+            {
+              "name": "Acme",
+              "image": {
+                "url": "https://example.com/logo-acme.png",
+                "alt": "Acme"
+              }
+            },
+            {
+              "name": "Borealis"
+            },
+            {
+              "name": "Cinder"
+            }
+          ]
+        }
+      ]
+    },
+    "banner": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "banner",
+          "type": "banner",
+          "tone": "note",
+          "text": "We ship every week. Read what changed.",
+          "action": {
+            "label": "Read the changelog",
+            "href": "https://example.com/changelog"
+          }
+        }
+      ]
+    },
+    "media": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "media",
+          "type": "media",
+          "eyebrow": "Bread",
+          "heading": "Baked before sunrise",
+          "body": "Every loaf is mixed, proofed and baked in our kitchen the same morning.",
+          "image": {
+            "url": "https://example.com/bread.jpg",
+            "alt": "Sourdough loaves on a wooden counter"
+          },
+          "action": {
+            "label": "See the menu",
+            "href": "https://example.com/menu"
+          }
+        }
+      ]
+    },
+    "team": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "team",
+          "type": "team",
+          "eyebrow": "People",
+          "heading": "The team behind the work",
+          "items": [
+            {
+              "name": "Noor Haddad",
+              "role": "Head of delivery",
+              "image": {
+                "url": "https://example.com/team.jpg",
+                "alt": "Noor Haddad"
+              },
+              "bio": "Noor has shipped software for twelve years."
+            },
+            {
+              "name": "Ana Ruiz",
+              "role": "Engineering"
+            },
+            {
+              "name": "Sam Okafor",
+              "role": "Design"
+            }
+          ]
+        }
+      ]
+    },
+    "menu": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "menu",
+          "type": "menu",
+          "eyebrow": "Menu",
+          "heading": "Baked before sunrise",
+          "groups": [
+            {
+              "title": "Bread",
+              "items": [
+                {
+                  "name": "Sourdough",
+                  "description": "Long-fermented rye.",
+                  "price": "6.50",
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Cinnamon bun",
+                  "description": "Baked every morning.",
+                  "price": "3.20"
+                }
+              ]
+            },
+            {
+              "title": "Drinks",
+              "items": [
+                {
+                  "name": "Flat white",
+                  "description": "Oat milk optional.",
+                  "price": "3.80"
+                }
+              ]
+            }
+          ],
+          "note": "Prices in euro."
+        }
+      ]
+    },
+    "testimonials": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "testimonials",
+          "type": "testimonials",
+          "eyebrow": "People",
+          "heading": "What our regulars say",
+          "items": [
+            {
+              "quote": "The best sourdough in Utrecht.",
+              "by": "Noor Haddad",
+              "role": "Regular since 2021"
+            },
+            {
+              "quote": "I come for the cinnamon buns.",
+              "by": "Ana Ruiz"
+            }
+          ]
+        }
+      ]
+    },
+    "marquee": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "marquee",
+          "type": "marquee",
+          "items": [
+            {
+              "text": "Deeg & Dag"
+            },
+            {
+              "text": "Bakkerij"
+            },
+            {
+              "text": "Utrecht"
+            }
+          ],
+          "speed": "slow"
+        }
+      ]
+    },
+    "bento": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "bento",
+          "type": "bento",
+          "eyebrow": "Why us",
+          "heading": "Small bakery, long ferment",
+          "items": [
+            {
+              "title": "Baked daily",
+              "body": "Every loaf is mixed and proofed in house.",
+              "icon": "check",
+              "size": "wide"
+            },
+            {
+              "title": "Open at seven",
+              "body": "For the early commuters.",
+              "icon": "clock"
+            }
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "contact",
+          "type": "contact",
+          "eyebrow": "Visit",
+          "heading": "Come by",
+          "address": "Bakkerstraat 1, Utrecht",
+          "hours": [
+            {
+              "day": "Monday to Friday",
+              "time": "07:00 - 17:00"
+            },
+            {
+              "day": "Saturday",
+              "time": "08:00 - 14:00"
+            }
+          ],
+          "phone": "+31 30 123 4567",
+          "note": "Closed on Sundays."
+        }
+      ]
+    },
+    "countdown": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "countdown",
+          "type": "countdown",
+          "title": "Opening day",
+          "date": "2026-12-19",
+          "note": "We open at seven.",
+          "action": {
+            "label": "Add to calendar",
+            "href": "https://example.com/opening"
+          }
+        }
+      ]
+    },
+    "articles": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {},
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "articles",
+          "type": "articles",
+          "eyebrow": "Journal",
+          "heading": "From the bakery notebook",
+          "items": [
+            {
+              "title": "Why sourdough takes two days",
+              "excerpt": "Long fermentation is the whole trick.",
+              "date": "2026-12-01",
+              "image": {
+                "url": "https://example.com/article-bread.jpg",
+                "alt": "A sliced sourdough loaf"
+              },
+              "href": "/blog"
+            },
+            {
+              "title": "Rye, explained",
+              "excerpt": "Denser, darker, and worth the wait.",
+              "date": "2026-11-18"
+            }
+          ],
+          "note": "New notes every other week."
+        }
+      ]
+    },
+    "video": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {},
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "video",
+          "type": "video",
+          "eyebrow": "Watch",
+          "heading": "How we shape a loaf",
+          "url": "https://example.com/shaping",
+          "caption": "Three minutes, no music."
+        }
+      ]
+    },
+    "map": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {},
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "map",
+          "type": "map",
+          "eyebrow": "Visit",
+          "heading": "Find the bakery",
+          "address": "Bakkerstraat 1, Utrecht",
+          "label": "Find us",
+          "link": {
+            "label": "Open in maps",
+            "href": "https://example.com/maps"
+          },
+          "note": "Closed on Mondays."
+        }
+      ]
+    },
+    "agenda": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {},
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "agenda",
+          "type": "agenda",
+          "eyebrow": "Daily",
+          "heading": "What happens when",
+          "items": [
+            {
+              "when": "07:00",
+              "title": "First bake",
+              "body": "The ovens come up to temperature.",
+              "who": "The night team",
+              "where": "Main oven"
+            },
+            {
+              "when": "09:00",
+              "title": "Sourdough ready",
+              "body": "First loaves on the shelf.",
+              "where": "Front counter"
+            }
+          ],
+          "note": "Times shift on Sundays."
+        }
+      ]
+    },
+    "split": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {},
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "split",
+          "type": "split",
+          "eyebrow": "Craft",
+          "heading": "Two things we never automate",
+          "rows": [
+            {
+              "title": "Mixed by hand",
+              "body": "Every dough is folded by a person, never a machine.",
+              "bullets": [
+                "Three folds",
+                "Overnight proof"
+              ],
+              "image": {
+                "url": "https://example.com/split-hands.jpg",
+                "alt": "Hands folding dough"
+              }
+            },
+            {
+              "title": "Baked in stone",
+              "body": "The deck oven holds heat through the whole bake.",
+              "flip": true
+            }
+          ],
+          "note": "The rest is patience."
+        }
+      ]
+    },
+    "hero": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {
+        "palette": "warm",
+        "accent": "ember",
+        "typography": "serif",
+        "radius": "soft",
+        "motion": "subtle",
+        "motif": "plain",
+        "background": "plain",
+        "heroLayout": "centered"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "eyebrow": "Deeg & Dag",
+          "title": "Bread, baked this morning",
+          "sub": "A small bakery on the corner.",
+          "actions": [
+            {
+              "label": "See the menu",
+              "href": "https://example.com/menu"
+            }
+          ],
+          "note": "Open from seven.",
+          "image": {
+            "url": "https://example.com/hero.jpg",
+            "alt": "Loaves cooling on a rack",
+            "crop": "wide"
+          }
+        }
+      ]
+    },
+    "gallery": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {
+        "palette": "warm",
+        "accent": "ember",
+        "typography": "serif",
+        "radius": "soft",
+        "motion": "subtle",
+        "motif": "plain",
+        "background": "plain",
+        "heroLayout": "centered"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "gallery",
+          "type": "gallery",
+          "images": [
+            {
+              "url": "https://example.com/loaf.jpg",
+              "alt": "Sourdough cooling on a rack"
+            },
+            {
+              "url": "https://example.com/oven.jpg",
+              "alt": "The stone deck oven"
+            }
+          ]
+        }
+      ]
+    },
+    "form": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {
+        "palette": "warm",
+        "accent": "ember",
+        "typography": "serif",
+        "radius": "soft",
+        "motion": "subtle",
+        "motif": "plain",
+        "background": "plain",
+        "heroLayout": "centered"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "form",
+          "type": "form",
+          "eyebrow": "Write to us",
+          "heading": "Bread questions",
+          "fields": [
+            {
+              "name": "email",
+              "label": "Email",
+              "placeholder": "hello@yourbakery.nl"
+            },
+            {
+              "name": "message",
+              "label": "What do you need?",
+              "placeholder": ""
+            }
+          ],
+          "submit": {
+            "label": "Send",
+            "href": "mailto:hello@example.com"
+          },
+          "note": "We answer within a day."
+        }
+      ]
+    },
+    "products": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {
+        "palette": "warm",
+        "accent": "ember",
+        "typography": "serif",
+        "radius": "soft",
+        "motion": "subtle",
+        "motif": "plain",
+        "background": "plain",
+        "heroLayout": "centered"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "products",
+          "type": "products",
+          "eyebrow": "The counter",
+          "heading": "Bread today",
+          "items": [
+            {
+              "name": "Country loaf",
+              "description": "A 48-hour ferment",
+              "price": "5.50",
+              "badge": "Best seller",
+              "image": {
+                "url": "https://example.com/loaf.jpg",
+                "alt": "A round sourdough loaf",
+                "crop": "wide"
+              },
+              "cta": {
+                "label": "Order",
+                "href": "https://example.com/order"
+              }
+            },
+            {
+              "name": "Seeded rye",
+              "description": "Toasted seeds",
+              "price": "6.00"
+            }
+          ]
+        }
+      ]
+    },
+    "downloads": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "design": {
+        "palette": "warm",
+        "accent": "ember",
+        "typography": "serif",
+        "radius": "soft",
+        "motion": "subtle",
+        "motif": "plain",
+        "background": "plain",
+        "heroLayout": "centered"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "downloads",
+          "type": "downloads",
+          "eyebrow": "Take it with you",
+          "heading": "Downloads",
+          "items": [
+            {
+              "title": "Menu",
+              "description": "Our full menu",
+              "href": "https://example.com/menu.pdf",
+              "kind": "PDF",
+              "size": "120 KB"
+            },
+            {
+              "title": "Allergens",
+              "description": "What is in each loaf",
+              "href": "https://example.com/allergens.pdf",
+              "kind": "PDF"
+            }
+          ]
+        }
+      ]
+    },
+    "features": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "features",
+          "type": "features",
+          "eyebrow": "Why Deeg & Dag",
+          "heading": "Baked the slow way",
+          "items": [
+            {
+              "icon": "check",
+              "title": "48-hour ferment",
+              "body": "Every loaf rests two days before it meets the oven."
+            },
+            {
+              "icon": "clock",
+              "title": "Out by seven",
+              "body": "The first bake leaves the oven before the street wakes up."
+            }
+          ]
+        }
+      ]
+    },
+    "steps": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "steps",
+          "type": "steps",
+          "eyebrow": "How we bake",
+          "heading": "Three quiet steps",
+          "items": [
+            {
+              "title": "Mix at noon",
+              "body": "Flour, water, salt and time."
+            },
+            {
+              "title": "Rest overnight",
+              "body": "The dough proves in the cold room."
+            },
+            {
+              "title": "Bake at dawn",
+              "body": "Stone deck, 250 degrees, twenty minutes."
+            }
+          ]
+        }
+      ]
+    },
+    "stats": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "stats",
+          "type": "stats",
+          "items": [
+            {
+              "value": "48 h",
+              "label": "ferment"
+            },
+            {
+              "value": "6 am",
+              "label": "first bake"
+            },
+            {
+              "value": "100%",
+              "label": "organic flour"
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "quote",
+          "type": "quote",
+          "text": "I have bought bread here every Saturday for six years.",
+          "by": "Noor Haddad, regular"
+        }
+      ]
+    },
+    "faq": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "faq",
+          "type": "faq",
+          "eyebrow": "Questions",
+          "heading": "Before you visit",
+          "items": [
+            {
+              "q": "Do you take orders?",
+              "a": "Yes, for whole loaves and celebration breads, two days ahead."
+            },
+            {
+              "q": "Is there gluten-free bread?",
+              "a": "On Fridays only, baked in a separate tin."
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "cta",
+          "type": "cta",
+          "title": "Save your Saturday loaf",
+          "sub": "Order before Thursday evening.",
+          "actions": [
+            {
+              "label": "Order a loaf",
+              "href": "https://example.com/order"
+            }
+          ]
+        }
+      ]
+    },
+    "newsletter": {
+      "version": 1,
+      "locale": "en",
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "sections": [
+        {
+          "id": "newsletter",
+          "type": "newsletter",
+          "eyebrow": "The Saturday list",
+          "heading": "One email each Friday",
+          "body": "Sourdough notes, what is baking, and nothing else.",
+          "placeholder": "you@example.com",
+          "submit": {
+            "label": "Keep me posted",
+            "href": "/site-studio"
+          },
+          "note": "Unsubscribe any time."
+        }
+      ]
+    }
+  }
+}

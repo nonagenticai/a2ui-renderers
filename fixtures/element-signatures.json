@@ -1,0 +1,1762 @@
+{
+  "elements": {
+    "agenda": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Daily"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "What happens when"
+      },
+      {
+        "class": "agenda-when",
+        "component": "Text",
+        "tag": "time",
+        "text": "07:00"
+      },
+      {
+        "class": "agenda-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "First bake"
+      },
+      {
+        "class": "agenda-body",
+        "component": "Text",
+        "tag": "p",
+        "text": "The ovens come up to temperature."
+      },
+      {
+        "class": "agenda-who",
+        "component": "Text",
+        "tag": "span",
+        "text": "The night team"
+      },
+      {
+        "class": "agenda-where",
+        "component": "Text",
+        "tag": "span",
+        "text": "Main oven"
+      },
+      {
+        "class": "agenda-when",
+        "component": "Text",
+        "tag": "time",
+        "text": "09:00"
+      },
+      {
+        "class": "agenda-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Sourdough ready"
+      },
+      {
+        "class": "agenda-body",
+        "component": "Text",
+        "tag": "p",
+        "text": "First loaves on the shelf."
+      },
+      {
+        "class": "agenda-where",
+        "component": "Text",
+        "tag": "span",
+        "text": "Front counter"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Times shift on Sundays."
+      }
+    ],
+    "articles": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Journal"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "From the bakery notebook"
+      },
+      {
+        "class": "article-image crop-wide",
+        "component": "Image",
+        "description": "A sliced sourdough loaf",
+        "url": "https://example.com/article-bread.jpg"
+      },
+      {
+        "class": "article-date",
+        "component": "Text",
+        "tag": "time",
+        "text": "2026-12-01"
+      },
+      {
+        "class": "article-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Why sourdough takes two days"
+      },
+      {
+        "class": "article-excerpt",
+        "component": "Text",
+        "tag": "p",
+        "text": "Long fermentation is the whole trick."
+      },
+      {
+        "class": "btn article-link",
+        "component": "Button",
+        "event": "open",
+        "url": "/blog"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Read more"
+      },
+      {
+        "class": "article-date",
+        "component": "Text",
+        "tag": "time",
+        "text": "2026-11-18"
+      },
+      {
+        "class": "article-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Rye, explained"
+      },
+      {
+        "class": "article-excerpt",
+        "component": "Text",
+        "tag": "p",
+        "text": "Denser, darker, and worth the wait."
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "New notes every other week."
+      }
+    ],
+    "banner": [
+      {
+        "class": "banner-text",
+        "component": "Text",
+        "tag": "p",
+        "text": "We ship every week. Read what changed."
+      },
+      {
+        "class": "btn btn-lg hero-cta",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/changelog"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Read the changelog"
+      }
+    ],
+    "bento": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Why us"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Small bakery, long ferment"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": ""
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Baked daily"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Every loaf is mixed and proofed in house."
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": ""
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Open at seven"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "For the early commuters."
+      }
+    ],
+    "callout": [
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Preview only"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Only your browser sees this page until you publish."
+      }
+    ],
+    "chart": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Chart"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Where surfaces live"
+      },
+      {
+        "class": "bar-label",
+        "component": "Text",
+        "tag": "span",
+        "text": "Static surfaces"
+      },
+      {
+        "class": "bar-value",
+        "component": "Text",
+        "tag": "span",
+        "text": "100"
+      },
+      {
+        "class": "bar-label",
+        "component": "Text",
+        "tag": "span",
+        "text": "Chat cards"
+      },
+      {
+        "class": "bar-value",
+        "component": "Text",
+        "tag": "span",
+        "text": "25"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Share of the site's surfaces."
+      }
+    ],
+    "compare": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Compare"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Static and authored"
+      },
+      {
+        "class": "compare-corner",
+        "component": "Text",
+        "tag": "th",
+        "text": ""
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "th",
+        "text": "Static page"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "th",
+        "text": "Studio page"
+      },
+      {
+        "class": "compare-label",
+        "component": "Text",
+        "tag": "th",
+        "text": "Built by"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "td",
+        "text": "Build script"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "td",
+        "text": "Conversation"
+      },
+      {
+        "class": "compare-label",
+        "component": "Text",
+        "tag": "th",
+        "text": "Lives at"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "td",
+        "text": "/a2ui"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "td",
+        "text": "/p/<slug>"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Both are A2UI."
+      }
+    ],
+    "contact": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Visit"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Come by"
+      },
+      {
+        "class": "contact-address-text",
+        "component": "Text",
+        "tag": "address",
+        "text": "Bakkerstraat 1, Utrecht"
+      },
+      {
+        "class": "hours-day",
+        "component": "Text",
+        "tag": "span",
+        "text": "Monday to Friday"
+      },
+      {
+        "class": "hours-time",
+        "component": "Text",
+        "tag": "span",
+        "text": "07:00 - 17:00"
+      },
+      {
+        "class": "hours-day",
+        "component": "Text",
+        "tag": "span",
+        "text": "Saturday"
+      },
+      {
+        "class": "hours-time",
+        "component": "Text",
+        "tag": "span",
+        "text": "08:00 - 14:00"
+      },
+      {
+        "class": "contact-phone-number",
+        "component": "Text",
+        "tag": "span",
+        "text": "+31 30 123 4567"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Closed on Sundays."
+      }
+    ],
+    "countdown": [
+      {
+        "class": "countdown-title",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Opening day"
+      },
+      {
+        "class": "countdown-date",
+        "component": "Text",
+        "tag": "time",
+        "text": "2026-12-19"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "We open at seven."
+      },
+      {
+        "class": "btn btn-lg hero-cta",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/opening"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Add to calendar"
+      }
+    ],
+    "cta": [
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Save your Saturday loaf"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Order before Thursday evening."
+      },
+      {
+        "class": "btn btn-teal btn-lg hero-cta",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/order"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Order a loaf"
+      }
+    ],
+    "downloads": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Take it with you"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Downloads"
+      },
+      {
+        "class": "download-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Menu"
+      },
+      {
+        "class": "download-desc",
+        "component": "Text",
+        "tag": "p",
+        "text": "Our full menu"
+      },
+      {
+        "class": "download-meta",
+        "component": "Text",
+        "tag": "span",
+        "text": "PDF · 120 KB"
+      },
+      {
+        "class": "btn download-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/menu.pdf"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Download"
+      },
+      {
+        "class": "download-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Allergens"
+      },
+      {
+        "class": "download-desc",
+        "component": "Text",
+        "tag": "p",
+        "text": "What is in each loaf"
+      },
+      {
+        "class": "download-meta",
+        "component": "Text",
+        "tag": "span",
+        "text": "PDF"
+      },
+      {
+        "class": "btn download-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/allergens.pdf"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Download"
+      }
+    ],
+    "faq": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Questions"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Before you visit"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "summary",
+        "text": "Do you take orders?"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Yes, for whole loaves and celebration breads, two days ahead."
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "summary",
+        "text": "Is there gluten-free bread?"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "On Fridays only, baked in a separate tin."
+      }
+    ],
+    "features": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Why Deeg & Dag"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Baked the slow way"
+      },
+      {
+        "class": "feature",
+        "component": "Icon",
+        "icon": "check",
+        "icon_class": "ic teal"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "48-hour ferment"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Every loaf rests two days before it meets the oven."
+      },
+      {
+        "class": "feature",
+        "component": "Icon",
+        "icon": "clock",
+        "icon_class": "ic teal"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Out by seven"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "The first bake leaves the oven before the street wakes up."
+      }
+    ],
+    "footer": [
+      {
+        "class": "footer-name",
+        "component": "Text",
+        "tag": "strong",
+        "text": "Nonagentic"
+      },
+      {
+        "class": "footer-tagline",
+        "component": "Text",
+        "tag": "p",
+        "text": "Software that ships every week."
+      },
+      {
+        "class": "footer-col-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Product"
+      },
+      {
+        "class": "footer-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/platform"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Platform"
+      },
+      {
+        "class": "footer-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/docs"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Docs"
+      },
+      {
+        "class": "footer-col-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Company"
+      },
+      {
+        "class": "footer-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/careers"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Careers"
+      },
+      {
+        "class": "footer-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/contact"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Contact"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "© 2026 Nonagentic BV"
+      }
+    ],
+    "form": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Write to us"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Bread questions"
+      },
+      {
+        "class": "btn btn-teal form-submit",
+        "component": "Button",
+        "event": "open",
+        "url": "mailto:hello@example.com"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Send"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "We answer within a day."
+      }
+    ],
+    "gallery": [
+      {
+        "class": "gallery-item",
+        "component": "Image",
+        "description": "Sourdough cooling on a rack",
+        "url": "https://example.com/loaf.jpg"
+      },
+      {
+        "class": "gallery-item",
+        "component": "Image",
+        "description": "The stone deck oven",
+        "url": "https://example.com/oven.jpg"
+      }
+    ],
+    "hero": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Deeg & Dag"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h1",
+        "text": "Bread, baked this morning"
+      },
+      {
+        "class": "sub",
+        "component": "Text",
+        "tag": "p",
+        "text": "A small bakery on the corner."
+      },
+      {
+        "class": "btn btn-teal btn-lg hero-cta",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/menu"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "See the menu"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Open from seven."
+      },
+      {
+        "class": "hero-image crop-wide",
+        "component": "Image",
+        "description": "Loaves cooling on a rack",
+        "url": "https://example.com/hero.jpg"
+      }
+    ],
+    "logos": [
+      {
+        "class": "logo-title",
+        "component": "Text",
+        "tag": "p",
+        "text": "Trusted by teams at"
+      },
+      {
+        "class": "logo-image",
+        "component": "Image",
+        "description": "Acme",
+        "url": "https://example.com/logo-acme.png"
+      },
+      {
+        "class": "logo-name",
+        "component": "Text",
+        "tag": "span",
+        "text": "Acme"
+      },
+      {
+        "class": "logo-name",
+        "component": "Text",
+        "tag": "span",
+        "text": "Borealis"
+      },
+      {
+        "class": "logo-name",
+        "component": "Text",
+        "tag": "span",
+        "text": "Cinder"
+      }
+    ],
+    "map": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Visit"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Find the bakery"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": ""
+      },
+      {
+        "class": "map-label",
+        "component": "Text",
+        "tag": "span",
+        "text": "Find us"
+      },
+      {
+        "class": "map-address",
+        "component": "Text",
+        "tag": "address",
+        "text": "Bakkerstraat 1, Utrecht"
+      },
+      {
+        "class": "btn map-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/maps"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "",
+        "text": "Open in maps"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Closed on Mondays."
+      }
+    ],
+    "marquee": [
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Deeg & Dag"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Bakkerij"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Utrecht"
+      }
+    ],
+    "media": [
+      {
+        "class": "media-image",
+        "component": "Image",
+        "description": "Sourdough loaves on a wooden counter",
+        "url": "https://example.com/bread.jpg"
+      },
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Bread"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Baked before sunrise"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Every loaf is mixed, proofed and baked in our kitchen the same morning."
+      },
+      {
+        "class": "btn btn-lg hero-cta",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/menu"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "See the menu"
+      }
+    ],
+    "menu": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Menu"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Baked before sunrise"
+      },
+      {
+        "class": "menu-group-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Bread"
+      },
+      {
+        "class": "menu-name",
+        "component": "Text",
+        "tag": "span",
+        "text": "Sourdough"
+      },
+      {
+        "class": "menu-desc",
+        "component": "Text",
+        "tag": "p",
+        "text": "Long-fermented rye."
+      },
+      {
+        "class": "menu-tag",
+        "component": "Text",
+        "tag": "span",
+        "text": "vegan"
+      },
+      {
+        "class": "menu-price",
+        "component": "Text",
+        "tag": "span",
+        "text": "6.50"
+      },
+      {
+        "class": "menu-name",
+        "component": "Text",
+        "tag": "span",
+        "text": "Cinnamon bun"
+      },
+      {
+        "class": "menu-desc",
+        "component": "Text",
+        "tag": "p",
+        "text": "Baked every morning."
+      },
+      {
+        "class": "menu-price",
+        "component": "Text",
+        "tag": "span",
+        "text": "3.20"
+      },
+      {
+        "class": "menu-group-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Drinks"
+      },
+      {
+        "class": "menu-name",
+        "component": "Text",
+        "tag": "span",
+        "text": "Flat white"
+      },
+      {
+        "class": "menu-desc",
+        "component": "Text",
+        "tag": "p",
+        "text": "Oat milk optional."
+      },
+      {
+        "class": "menu-price",
+        "component": "Text",
+        "tag": "span",
+        "text": "3.80"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Prices in euro."
+      }
+    ],
+    "nav": [
+      {
+        "class": "nav-brand",
+        "component": "Text",
+        "tag": "span",
+        "text": "Nonagentic"
+      },
+      {
+        "class": "nav-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/platform"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Platform"
+      },
+      {
+        "class": "nav-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/pricing"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Pricing"
+      },
+      {
+        "class": "nav-link",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/start"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Get started"
+      }
+    ],
+    "newsletter": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "The Saturday list"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "One email each Friday"
+      },
+      {
+        "class": "newsletter-body",
+        "component": "Text",
+        "tag": "p",
+        "text": "Sourdough notes, what is baking, and nothing else."
+      },
+      {
+        "class": "btn btn-teal newsletter-submit",
+        "component": "Button",
+        "event": "open",
+        "url": "/site-studio"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Keep me posted"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Unsubscribe any time."
+      }
+    ],
+    "pricing": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Pricing"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Plans"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Community"
+      },
+      {
+        "class": "price",
+        "component": "Text",
+        "tag": "span",
+        "text": "Free"
+      },
+      {
+        "class": "period",
+        "component": "Text",
+        "tag": "span",
+        "text": "forever"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "One page"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Public link"
+      },
+      {
+        "class": "btn btn-teal",
+        "component": "Button",
+        "event": "open",
+        "url": "/site-studio"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Start"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Studio"
+      },
+      {
+        "class": "price",
+        "component": "Text",
+        "tag": "span",
+        "text": "Custom"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Private pages"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Email support"
+      },
+      {
+        "class": "btn btn-teal",
+        "component": "Button",
+        "event": "open",
+        "url": "/book"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Talk to us"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "No credit card."
+      }
+    ],
+    "products": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "The counter"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Bread today"
+      },
+      {
+        "class": "product-image crop-wide",
+        "component": "Image",
+        "description": "A round sourdough loaf",
+        "url": "https://example.com/loaf.jpg"
+      },
+      {
+        "class": "product-badge",
+        "component": "Text",
+        "tag": "span",
+        "text": "Best seller"
+      },
+      {
+        "class": "product-name",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Country loaf"
+      },
+      {
+        "class": "product-desc",
+        "component": "Text",
+        "tag": "p",
+        "text": "A 48-hour ferment"
+      },
+      {
+        "class": "product-price",
+        "component": "Text",
+        "tag": "span",
+        "text": "5.50"
+      },
+      {
+        "class": "btn product-cta",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/order"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Order"
+      },
+      {
+        "class": "product-name",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Seeded rye"
+      },
+      {
+        "class": "product-desc",
+        "component": "Text",
+        "tag": "p",
+        "text": "Toasted seeds"
+      },
+      {
+        "class": "product-price",
+        "component": "Text",
+        "tag": "span",
+        "text": "6.00"
+      }
+    ],
+    "quote": [
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "blockquote",
+        "text": "I have bought bread here every Saturday for six years."
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "cite",
+        "text": "Noor Haddad, regular"
+      }
+    ],
+    "split": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Craft"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Two things we never automate"
+      },
+      {
+        "class": "split-image crop-wide",
+        "component": "Image",
+        "description": "Hands folding dough",
+        "url": "https://example.com/split-hands.jpg"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Mixed by hand"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Every dough is folded by a person, never a machine."
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Three folds"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Overnight proof"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Baked in stone"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "The deck oven holds heat through the whole bake."
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "The rest is patience."
+      }
+    ],
+    "stats": [
+      {
+        "class": "value",
+        "component": "Text",
+        "tag": "span",
+        "text": "48 h"
+      },
+      {
+        "class": "label",
+        "component": "Text",
+        "tag": "span",
+        "text": "ferment"
+      },
+      {
+        "class": "value",
+        "component": "Text",
+        "tag": "span",
+        "text": "6 am"
+      },
+      {
+        "class": "label",
+        "component": "Text",
+        "tag": "span",
+        "text": "first bake"
+      },
+      {
+        "class": "value",
+        "component": "Text",
+        "tag": "span",
+        "text": "100%"
+      },
+      {
+        "class": "label",
+        "component": "Text",
+        "tag": "span",
+        "text": "organic flour"
+      }
+    ],
+    "status": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Status"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "What is live"
+      },
+      {
+        "class": "pill live",
+        "component": "Text",
+        "tag": "span",
+        "text": "Live"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Widget"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Interactive cards."
+      },
+      {
+        "class": "pill next",
+        "component": "Text",
+        "tag": "span",
+        "text": "Next"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "More"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Coming."
+      }
+    ],
+    "steps": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "How we bake"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Three quiet steps"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Mix at noon"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Flour, water, salt and time."
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Rest overnight"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "The dough proves in the cold room."
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Bake at dawn"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Stone deck, 250 degrees, twenty minutes."
+      }
+    ],
+    "table": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Table"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Surfaces"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "th",
+        "text": "Page"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "th",
+        "text": "State"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "td",
+        "text": "/a2ui"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "td",
+        "text": "Live"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "td",
+        "text": "/site-studio"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "td",
+        "text": "Beta"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Content, not markup."
+      }
+    ],
+    "team": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "People"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "The team behind the work"
+      },
+      {
+        "class": "team-image crop-square",
+        "component": "Image",
+        "description": "Noor Haddad",
+        "url": "https://example.com/team.jpg"
+      },
+      {
+        "class": "team-name",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Noor Haddad"
+      },
+      {
+        "class": "team-role",
+        "component": "Text",
+        "tag": "p",
+        "text": "Head of delivery"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Noor has shipped software for twelve years."
+      },
+      {
+        "class": "team-name",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Ana Ruiz"
+      },
+      {
+        "class": "team-role",
+        "component": "Text",
+        "tag": "p",
+        "text": "Engineering"
+      },
+      {
+        "class": "team-name",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Sam Okafor"
+      },
+      {
+        "class": "team-role",
+        "component": "Text",
+        "tag": "p",
+        "text": "Design"
+      }
+    ],
+    "testimonials": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "People"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "What our regulars say"
+      },
+      {
+        "class": "testimonial-quote",
+        "component": "Text",
+        "tag": "blockquote",
+        "text": "The best sourdough in Utrecht."
+      },
+      {
+        "class": "testimonial-by",
+        "component": "Text",
+        "tag": "p",
+        "text": "Noor Haddad"
+      },
+      {
+        "class": "testimonial-role",
+        "component": "Text",
+        "tag": "span",
+        "text": "Regular since 2021"
+      },
+      {
+        "class": "testimonial-quote",
+        "component": "Text",
+        "tag": "blockquote",
+        "text": "I come for the cinnamon buns."
+      },
+      {
+        "class": "testimonial-by",
+        "component": "Text",
+        "tag": "p",
+        "text": "Ana Ruiz"
+      }
+    ],
+    "timeline": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Flow"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "How a page is made"
+      },
+      {
+        "class": "when",
+        "component": "Text",
+        "tag": "span",
+        "text": "1"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Describe"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "You talk."
+      },
+      {
+        "class": "when",
+        "component": "Text",
+        "tag": "span",
+        "text": "2"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Compile"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "The bridge compiles."
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Publish"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "You get a link."
+      }
+    ],
+    "video": [
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Watch"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "How we shape a loaf"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": ""
+      },
+      {
+        "class": "video-frame",
+        "component": "Button",
+        "event": "open",
+        "url": "https://example.com/shaping"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Play"
+      },
+      {
+        "class": "video-caption",
+        "component": "Text",
+        "tag": "p",
+        "text": "Three minutes, no music."
+      }
+    ]
+  }
+}
