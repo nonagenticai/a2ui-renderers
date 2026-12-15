@@ -198,6 +198,50 @@
         "text": "New notes every other week."
       }
     ],
+    "audio": [
+      {
+        "class": "section audio-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Listen"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "The bake, in sound"
+      },
+      {
+        "class": "audio-body",
+        "component": "Text",
+        "tag": "p",
+        "text": "An eight-minute walk through the morning bake."
+      },
+      {
+        "class": "audio-player",
+        "component": "AudioPlayer",
+        "description": "Morning bake walkthrough",
+        "tag": "",
+        "url": "https://example.com/episode.mp3"
+      },
+      {
+        "class": "audio-caption",
+        "component": "Text",
+        "tag": "p",
+        "text": "Recorded before opening."
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Audio opens in your own player."
+      }
+    ],
     "banner": [
       {
         "class": "section banner banner-note",
@@ -307,6 +351,118 @@
         "component": "Text",
         "tag": "p",
         "text": "For the early commuters."
+      }
+    ],
+    "booking": [
+      {
+        "class": "section booking-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Reservations"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Book a table"
+      },
+      {
+        "class": "booking-modal",
+        "component": "Modal",
+        "tag": "details"
+      },
+      {
+        "class": "btn btn-teal booking-trigger",
+        "component": "Text",
+        "tag": "span",
+        "text": "Book a table"
+      },
+      {
+        "class": "booking-card",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "booking-body",
+        "component": "Text",
+        "tag": "p",
+        "text": "We hold tables for thirty minutes."
+      },
+      {
+        "class": "form-field",
+        "component": "TextField",
+        "label": "Your name",
+        "name": "name",
+        "placeholder": "Sam",
+        "tag": "",
+        "value": "/form/booking/name",
+        "variant": "shortText"
+      },
+      {
+        "class": "form-field",
+        "component": "TextField",
+        "label": "Email",
+        "name": "email",
+        "placeholder": "you@example.com",
+        "tag": "",
+        "value": "/form/booking/email",
+        "variant": "shortText"
+      },
+      {
+        "class": "form-field form-choice",
+        "component": "ChoicePicker",
+        "display_style": "checkbox",
+        "label": "Party size",
+        "name": "people",
+        "options": [
+          {
+            "label": "2",
+            "value": "2"
+          },
+          {
+            "label": "4",
+            "value": "4"
+          },
+          {
+            "label": "6",
+            "value": "6"
+          }
+        ],
+        "tag": "",
+        "value": "/form/booking/people",
+        "variant": "mutuallyExclusive"
+      },
+      {
+        "class": "form-field form-date",
+        "component": "DateTimeInput",
+        "enable_date": true,
+        "enable_time": false,
+        "label": "Preferred day",
+        "name": "when",
+        "tag": "",
+        "value": "/form/booking/when"
+      },
+      {
+        "class": "btn btn-teal form-submit",
+        "component": "Button",
+        "event": "submit_form"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Request a table"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "We confirm by email."
       }
     ],
     "callout": [
@@ -2344,6 +2500,127 @@
         "component": "Text",
         "tag": "p",
         "text": "Content, not markup."
+      }
+    ],
+    "tabs": [
+      {
+        "class": "section tabs-section",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Visit"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "What we do"
+      },
+      {
+        "class": "tabs-tabs",
+        "component": "Tabs",
+        "tag": ""
+      },
+      {
+        "class": "tabs-panel",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "tabs-tab-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Bread every morning"
+      },
+      {
+        "class": "tabs-body",
+        "component": "Text",
+        "tag": "p",
+        "text": "Loaves come out at seven."
+      },
+      {
+        "class": "tabs-bullets",
+        "component": "List",
+        "tag": "ul"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Sourdough"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Rye"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Baguette"
+      },
+      {
+        "class": "tabs-panel",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "tabs-tab-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Coffee and pastry"
+      },
+      {
+        "class": "tabs-body",
+        "component": "Text",
+        "tag": "p",
+        "text": "Espresso pulled to order."
+      },
+      {
+        "class": "tabs-panel",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "tabs-tab-title",
+        "component": "Text",
+        "tag": "h3",
+        "text": "For restaurants"
+      },
+      {
+        "class": "tabs-body",
+        "component": "Text",
+        "tag": "p",
+        "text": "Standing orders delivered before service."
+      },
+      {
+        "class": "tabs-bullets",
+        "component": "List",
+        "tag": "ul"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Daily delivery"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "li",
+        "text": "Invoiced monthly"
+      },
+      {
+        "class": "fine",
+        "component": "Text",
+        "tag": "p",
+        "text": "Ask at the counter for today's bake."
       }
     ],
     "team": [
