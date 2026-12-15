@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // The element contract, checked without either private repo.
 //
-// `element-specs.json` are the 36 page specs the studio's agent composes.
+// `element-specs.json` are the 39 page specs the studio's agent composes.
 // `element-signatures.json` are the user-visible leaves the site's Python macros
 // build for the same content, in paint order. Both are byte-for-byte copies of
 // artefacts committed in `nonagenticai/nonagentic_homepage`; each side's own CI
@@ -31,6 +31,7 @@ const NODE_FIELDS = {
   Card: [],
   List: [],
   Tabs: [],
+  Modal: [],
   Divider: ['axis'],
   Text: ['tag', 'text'],
   Image: ['url', 'description'],
@@ -92,7 +93,7 @@ for (const name of sigFamilies) {
     if ('tag' in node && typeof node.tag !== 'string') {
       fail(`${name}[${index}] (${kind}): "tag" must be a string when present`);
     }
-    if (['Column', 'Row', 'Card', 'List', 'Tabs'].includes(kind) && typeof node.tag !== 'string') {
+    if (['Column', 'Row', 'Card', 'List', 'Tabs', 'Modal'].includes(kind) && typeof node.tag !== 'string') {
       fail(`${name}[${index}] (${kind}): wrapper "tag" is missing`);
     }
     for (const field of NODE_FIELDS[kind]) {

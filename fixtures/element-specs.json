@@ -69,6 +69,28 @@
       "title": "Element fixture",
       "version": 1
     },
+    "audio": {
+      "design": {},
+      "locale": "en",
+      "sections": [
+        {
+          "body": "An eight-minute walk through the morning bake.",
+          "caption": "Recorded before opening.",
+          "eyebrow": "Listen",
+          "heading": "The bake, in sound",
+          "id": "audio",
+          "note": "Audio opens in your own player.",
+          "src": "https://example.com/episode.mp3",
+          "title": "Morning bake walkthrough",
+          "type": "audio"
+        }
+      ],
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "version": 1
+    },
     "banner": {
       "locale": "en",
       "sections": [
@@ -110,6 +132,62 @@
             }
           ],
           "type": "bento"
+        }
+      ],
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "version": 1
+    },
+    "booking": {
+      "design": {},
+      "locale": "en",
+      "sections": [
+        {
+          "body": "We hold tables for thirty minutes.",
+          "extras": [
+            {
+              "display": "checkbox",
+              "kind": "choice",
+              "label": "Party size",
+              "name": "people",
+              "options": [
+                "2",
+                "4",
+                "6"
+              ],
+              "variant": "mutuallyExclusive"
+            },
+            {
+              "kind": "datetime",
+              "label": "Preferred day",
+              "name": "when",
+              "time": false
+            }
+          ],
+          "eyebrow": "Reservations",
+          "fields": [
+            {
+              "label": "Your name",
+              "name": "name",
+              "placeholder": "Sam"
+            },
+            {
+              "label": "Email",
+              "name": "email",
+              "placeholder": "you@example.com"
+            }
+          ],
+          "heading": "Book a table",
+          "id": "booking",
+          "note": "We confirm by email.",
+          "submit": {
+            "event": "submit_form",
+            "label": "Request a table"
+          },
+          "trigger": "Book a table",
+          "type": "booking"
         }
       ],
       "theme": {
@@ -1026,6 +1104,50 @@
             }
           ],
           "type": "table"
+        }
+      ],
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "version": 1
+    },
+    "tabs": {
+      "design": {},
+      "locale": "en",
+      "sections": [
+        {
+          "eyebrow": "Visit",
+          "heading": "What we do",
+          "id": "tabs",
+          "note": "Ask at the counter for today's bake.",
+          "tabs": [
+            {
+              "body": "Loaves come out at seven.",
+              "bullets": [
+                "Sourdough",
+                "Rye",
+                "Baguette"
+              ],
+              "heading": "Bread every morning",
+              "label": "Bakery"
+            },
+            {
+              "body": "Espresso pulled to order.",
+              "heading": "Coffee and pastry",
+              "label": "Cafe"
+            },
+            {
+              "body": "Standing orders delivered before service.",
+              "bullets": [
+                "Daily delivery",
+                "Invoiced monthly"
+              ],
+              "heading": "For restaurants",
+              "label": "Wholesale"
+            }
+          ],
+          "type": "tabs"
         }
       ],
       "theme": {
