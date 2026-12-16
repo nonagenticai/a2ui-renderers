@@ -49,7 +49,7 @@ on `@a2ui/web_core` 0.18.0 while the protocol is 1.0; the fixtures carry
 `book-editions.json`, `home-hero.json`, `applications.json` and `element-gallery.json` are copied
 byte-for-byte from the live site's committed artefacts
 (`nonagenticai/nonagentic_homepage`, `assets/a2ui/en/`). They exercise Text,
-Column, Row, Card, Image, Button, List and the 35-family gallery (the hero image, products,
+Column, Row, Card, Image, Button, List and the 41-family gallery (the hero image, products,
 downloads and the form's TextField, plus the table, callout and chart compositions), and the site's presentation extension
 (`component["@metadata"].extensions.html`) — a host that ignores the extension
 still renders a valid tree.

@@ -484,6 +484,170 @@
         "text": "Only your browser sees this page until you publish."
       }
     ],
+    "careers": [
+      {
+        "class": "section section-careers",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "Join the team"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Open roles"
+      },
+      {
+        "class": "career-list",
+        "component": "Column",
+        "tag": "ul"
+      },
+      {
+        "class": "career-item",
+        "component": "Column",
+        "tag": "li"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Weekend baker"
+      },
+      {
+        "class": "career-location",
+        "component": "Text",
+        "tag": "span",
+        "text": "Utrecht"
+      },
+      {
+        "class": "pill",
+        "component": "Text",
+        "tag": "span",
+        "text": "Part-time"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Early shifts in the stone-deck bakery."
+      },
+      {
+        "class": "btn career-apply",
+        "component": "Button",
+        "event": "open",
+        "url": "/jobs/weekend-baker"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "span",
+        "text": "Apply now"
+      },
+      {
+        "class": "career-item",
+        "component": "Column",
+        "tag": "li"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Counter lead"
+      },
+      {
+        "class": "career-location",
+        "component": "Text",
+        "tag": "span",
+        "text": "Utrecht"
+      },
+      {
+        "class": "pill",
+        "component": "Text",
+        "tag": "span",
+        "text": "Full-time"
+      }
+    ],
+    "changelog": [
+      {
+        "class": "section section-changelog",
+        "component": "Column",
+        "tag": ""
+      },
+      {
+        "class": "eyebrow",
+        "component": "Text",
+        "tag": "span",
+        "text": "What's new"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h2",
+        "text": "Release notes"
+      },
+      {
+        "class": "changelog-list",
+        "component": "Column",
+        "tag": "ol"
+      },
+      {
+        "class": "changelog-item",
+        "component": "Column",
+        "tag": "li"
+      },
+      {
+        "class": "changelog-date",
+        "component": "Text",
+        "tag": "time",
+        "text": "2026-12-01"
+      },
+      {
+        "class": "pill",
+        "component": "Text",
+        "tag": "span",
+        "text": "Release"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Design tokens are live"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Palettes, motion and shadow are named tokens."
+      },
+      {
+        "class": "changelog-item",
+        "component": "Column",
+        "tag": "li"
+      },
+      {
+        "class": "changelog-date",
+        "component": "Text",
+        "tag": "time",
+        "text": "2026-11-18"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "h3",
+        "text": "Multi-page sites"
+      },
+      {
+        "class": "",
+        "component": "Text",
+        "tag": "p",
+        "text": "Build up to five linked pages under one slug."
+      }
+    ],
     "chart": [
       {
         "class": "section section-chart",
@@ -1317,7 +1481,7 @@
     ],
     "gallery": [
       {
-        "class": "gallery",
+        "class": "gallery gallery-masonry gallery-lightbox",
         "component": "Column",
         "tag": "div"
       },

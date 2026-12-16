@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // The element contract, checked without either private repo.
 //
-// `element-specs.json` are the 39 page specs the studio's agent composes.
+// `element-specs.json` are the 41 page specs the studio's agent composes.
 // `element-signatures.json` are the user-visible leaves the site's Python macros
 // build for the same content, in paint order. Both are byte-for-byte copies of
 // artefacts committed in `nonagenticai/nonagentic_homepage`; each side's own CI

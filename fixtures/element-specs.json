@@ -213,6 +213,70 @@
       "title": "Element fixture",
       "version": 1
     },
+    "careers": {
+      "design": {},
+      "locale": "en",
+      "sections": [
+        {
+          "eyebrow": "Join the team",
+          "heading": "Open roles",
+          "id": "careers",
+          "items": [
+            {
+              "body": "Early shifts in the stone-deck bakery.",
+              "cta": {
+                "href": "/jobs/weekend-baker",
+                "label": "Apply now"
+              },
+              "kind": "Part-time",
+              "location": "Utrecht",
+              "title": "Weekend baker"
+            },
+            {
+              "kind": "Full-time",
+              "location": "Utrecht",
+              "title": "Counter lead"
+            }
+          ],
+          "type": "careers"
+        }
+      ],
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "version": 1
+    },
+    "changelog": {
+      "design": {},
+      "locale": "en",
+      "sections": [
+        {
+          "eyebrow": "What's new",
+          "heading": "Release notes",
+          "id": "changelog",
+          "items": [
+            {
+              "body": "Palettes, motion and shadow are named tokens.",
+              "date": "2026-12-01",
+              "tag": "Release",
+              "title": "Design tokens are live"
+            },
+            {
+              "body": "Build up to five linked pages under one slug.",
+              "date": "2026-11-18",
+              "title": "Multi-page sites"
+            }
+          ],
+          "type": "changelog"
+        }
+      ],
+      "theme": {
+        "mode": "light"
+      },
+      "title": "Element fixture",
+      "version": 1
+    },
     "chart": {
       "locale": "en",
       "sections": [
@@ -478,7 +542,7 @@
             }
           ],
           "id": "footer",
-          "note": "© 2026 Nonagentic BV",
+          "note": "\u00a9 2026 Nonagentic BV",
           "tagline": "Software that ships every week.",
           "type": "footer"
         }
@@ -591,6 +655,8 @@
               "url": "https://example.com/oven.jpg"
             }
           ],
+          "layout": "masonry",
+          "lightbox": true,
           "type": "gallery"
         }
       ],
