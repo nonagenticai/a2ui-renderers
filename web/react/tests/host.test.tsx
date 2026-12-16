@@ -42,7 +42,7 @@ test('element-gallery: the new element families render upstream (table, callout,
   expect(container.textContent).toContain('What the agent can author');
   expect(container.textContent).toContain('Compose');
   expect(container.textContent).toContain('100');
-  // The 35-family gallery: products, downloads, and the form's TextField labels.
+  // The 41-family gallery: products, downloads, and the form's TextField labels.
   expect(container.textContent).toContain('Common Practice');
   expect(container.textContent).toContain('Read the book');
   expect(container.textContent).toContain('Tell us what to build');

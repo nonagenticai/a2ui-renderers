@@ -1077,7 +1077,7 @@
         },
         "component": "Text",
         "id": "s1__text_1",
-        "text": "39",
+        "text": "41",
         "variant": "body"
       },
       {
@@ -1596,7 +1596,7 @@
         "@metadata": {
           "extensions": {
             "html": {
-              "class": "gallery",
+              "class": "gallery gallery-masonry gallery-lightbox",
               "tag": "div"
             }
           }
@@ -4682,6 +4682,949 @@
         "@metadata": {
           "extensions": {
             "html": {
+              "class": "tabs-tab-title",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tp1__text_1",
+        "text": "Bread every morning",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "tabs-body",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tp1__text_2",
+        "text": "Loaves come out at seven.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "li"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tp1__text_3",
+        "text": "Sourdough",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "li"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tp1__text_4",
+        "text": "Rye",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "tabs-bullets",
+              "tag": "ul"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "tp1__text_3",
+          "tp1__text_4"
+        ],
+        "component": "List",
+        "direction": "vertical",
+        "id": "tp1__list_1"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "tabs-panel"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "tp1__text_1",
+          "tp1__text_2",
+          "tp1__list_1"
+        ],
+        "component": "Column",
+        "id": "tp1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "tabs-tab-title",
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tp2__text_1",
+        "text": "Coffee and pastry",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "tabs-body",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "tp2__text_2",
+        "text": "Espresso pulled to order.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "tabs-panel"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "tp2__text_1",
+          "tp2__text_2"
+        ],
+        "component": "Column",
+        "id": "tp2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_tabs__text_1",
+        "text": "Tabs",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_tabs__text_2",
+        "text": "What we do",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "tabs-tabs"
+            }
+          }
+        },
+        "component": "Tabs",
+        "id": "e_tabs__tabs_1",
+        "tabs": [
+          {
+            "child": "tp1",
+            "title": "Bakery"
+          },
+          {
+            "child": "tp2",
+            "title": "Cafe"
+          }
+        ]
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_tabs__text_3",
+        "text": "Ask at the counter for today's bake.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section tabs-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "e_tabs__text_1",
+          "e_tabs__text_2",
+          "e_tabs__tabs_1",
+          "e_tabs__text_3"
+        ],
+        "component": "Column",
+        "id": "e_tabs",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_audio__text_1",
+        "text": "Listen",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_audio__text_2",
+        "text": "The bake, in sound",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "audio-body",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_audio__text_3",
+        "text": "An eight-minute walk through the morning bake.",
+        "variant": "body"
+      },
+      {
+        "@accessibility": {
+          "label": "Morning bake walkthrough"
+        },
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "audio-player",
+              "title": "Morning bake walkthrough"
+            }
+          }
+        },
+        "component": "AudioPlayer",
+        "description": "Morning bake walkthrough",
+        "id": "e_audio__audioplayer_1",
+        "url": "/assets/audio/demo-tone.wav"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "audio-caption",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_audio__text_4",
+        "text": "Recorded before opening.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section audio-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "e_audio__text_1",
+          "e_audio__text_2",
+          "e_audio__text_3",
+          "e_audio__audioplayer_1",
+          "e_audio__text_4"
+        ],
+        "component": "Column",
+        "id": "e_audio",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "changelog-date",
+              "tag": "time"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "cl1__text_1",
+        "text": "2026-12-01",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "pill",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "cl1__text_2",
+        "text": "Release",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "cl1__text_3",
+        "text": "Design tokens are live",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "cl1__text_4",
+        "text": "Palettes, motion and shadow are named tokens.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "changelog-item",
+              "tag": "li"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "cl1__text_1",
+          "cl1__text_2",
+          "cl1__text_3",
+          "cl1__text_4"
+        ],
+        "component": "Column",
+        "id": "cl1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "changelog-date",
+              "tag": "time"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "cl2__text_1",
+        "text": "2026-11-18",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "cl2__text_2",
+        "text": "Multi-page sites",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "cl2__text_3",
+        "text": "Build up to five linked pages under one slug.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "changelog-item",
+              "tag": "li"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "cl2__text_1",
+          "cl2__text_2",
+          "cl2__text_3"
+        ],
+        "component": "Column",
+        "id": "cl2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_changelog__text_1",
+        "text": "What's new",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_changelog__text_2",
+        "text": "Release notes",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "changelog-list",
+              "tag": "ol"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "cl1",
+          "cl2"
+        ],
+        "component": "Column",
+        "id": "e_changelog__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section section-changelog"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "e_changelog__text_1",
+          "e_changelog__text_2",
+          "e_changelog__column_1"
+        ],
+        "component": "Column",
+        "id": "e_changelog",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ca1__text_1",
+        "text": "Weekend baker",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "career-location",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ca1__text_2",
+        "text": "Utrecht",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "pill",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ca1__text_3",
+        "text": "Part-time",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ca1__text_4",
+        "text": "Early shifts in the stone-deck bakery.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "career-item",
+              "tag": "li"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ca1__text_1",
+          "ca1__text_2",
+          "ca1__text_3",
+          "ca1__text_4",
+          "ca1_cta"
+        ],
+        "component": "Column",
+        "id": "ca1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ca1_cta__text_1",
+        "text": "Apply now",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn career-apply"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "url": "/site-studio"
+            },
+            "name": "open"
+          }
+        },
+        "child": "ca1_cta__text_1",
+        "component": "Button",
+        "id": "ca1_cta",
+        "variant": "default"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h3"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ca2__text_1",
+        "text": "Counter lead",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "career-location",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ca2__text_2",
+        "text": "Utrecht",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "pill",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "ca2__text_3",
+        "text": "Full-time",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "career-item",
+              "tag": "li"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ca2__text_1",
+          "ca2__text_2",
+          "ca2__text_3"
+        ],
+        "component": "Column",
+        "id": "ca2",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_careers__text_1",
+        "text": "Join the team",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_careers__text_2",
+        "text": "Open roles",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "career-list",
+              "tag": "ul"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "ca1",
+          "ca2"
+        ],
+        "component": "Column",
+        "id": "e_careers__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section section-careers"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "e_careers__text_1",
+          "e_careers__text_2",
+          "e_careers__column_1"
+        ],
+        "component": "Column",
+        "id": "e_careers",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "form-field",
+              "name": "name"
+            }
+          }
+        },
+        "component": "TextField",
+        "id": "bf1",
+        "label": "Your name",
+        "placeholder": "Sam",
+        "value": {
+          "@path": "/form/booking/name"
+        },
+        "variant": "shortText"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "form-field form-choice",
+              "name": "people"
+            }
+          }
+        },
+        "component": "ChoicePicker",
+        "displayStyle": "checkbox",
+        "filterable": false,
+        "id": "bchoice",
+        "label": "Party size",
+        "options": [
+          {
+            "label": "2",
+            "value": "2"
+          },
+          {
+            "label": "4",
+            "value": "4"
+          }
+        ],
+        "value": {
+          "@path": "/form/booking/people"
+        },
+        "variant": "mutuallyExclusive"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "eyebrow",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_booking__text_1",
+        "text": "Reservations",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "h2"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_booking__text_2",
+        "text": "Book a table",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-teal booking-trigger",
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_booking__text_3",
+        "text": "Book a table",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "booking-body",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_booking__text_4",
+        "text": "We hold tables for thirty minutes.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "tag": "span"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_booking__text_5",
+        "text": "Request a table",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "btn btn-teal form-submit"
+            }
+          }
+        },
+        "action": {
+          "event": {
+            "context": {
+              "field0": {
+                "@path": "/form/booking/field0"
+              },
+              "field1": {
+                "@path": "/form/booking/field1"
+              }
+            },
+            "name": "submit_form"
+          }
+        },
+        "child": "e_booking__text_5",
+        "component": "Button",
+        "id": "e_booking__button_1",
+        "variant": "primary"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "booking-card"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "e_booking__text_4",
+          "bf1",
+          "bchoice",
+          "e_booking__button_1"
+        ],
+        "component": "Column",
+        "id": "e_booking__column_1",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "booking-modal",
+              "tag": "details"
+            }
+          }
+        },
+        "component": "Modal",
+        "content": "e_booking__column_1",
+        "id": "e_booking__modal_1",
+        "trigger": "e_booking__text_3"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "fine",
+              "tag": "p"
+            }
+          }
+        },
+        "component": "Text",
+        "id": "e_booking__text_6",
+        "text": "We confirm by email.",
+        "variant": "body"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
+              "class": "section booking-section"
+            }
+          }
+        },
+        "align": "stretch",
+        "children": [
+          "e_booking__text_1",
+          "e_booking__text_2",
+          "e_booking__modal_1",
+          "e_booking__text_6"
+        ],
+        "component": "Column",
+        "id": "e_booking",
+        "justify": "start"
+      },
+      {
+        "@metadata": {
+          "extensions": {
+            "html": {
               "class": "footer-name",
               "tag": "strong"
             }
@@ -4918,6 +5861,11 @@
           "newsletter",
           "contact",
           "count",
+          "e_tabs",
+          "e_audio",
+          "e_booking",
+          "e_changelog",
+          "e_careers",
           "footer",
           "stats"
         ],
